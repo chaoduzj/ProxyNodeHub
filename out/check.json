@@ -1,67 +1,67 @@
 {
-  "generated_at": "2026-11-28T00:56:08Z",
+  "generated_at": "2026-11-29T14:51:57Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 10774,
-  "working": 1865,
-  "failed": 8909,
+  "total": 3058,
+  "working": 164,
+  "failed": 2894,
   "by_type": {
-    "ss": 1224,
-    "trojan": 335,
-    "vless": 172,
-    "vmess": 127,
-    "hy2": 7
+    "vless": 52,
+    "vmess": 50,
+    "trojan": 5,
+    "ss": 52,
+    "hy2": 5
   },
   "fastest": [
     {
-      "name": "@FarazV2ray-40",
-      "delay_ms": 163,
+      "name": "@tootffarangi🍓-15",
+      "delay_ms": 135,
       "type": "ss"
     },
     {
-      "name": "@ConfigV2RayNG-20",
-      "delay_ms": 234,
+      "name": "🇺🇸US-138.197.89.234-0200",
+      "delay_ms": 136,
       "type": "ss"
     },
     {
-      "name": "تو کانال نتورلد نباشید قطع میشن@networld_vpn-17",
-      "delay_ms": 236,
-      "type": "ss"
+      "name": "🇨🇦-6",
+      "delay_ms": 155,
+      "type": "vmess"
     },
     {
-      "name": "@i10VPN⁵-3",
-      "delay_ms": 239,
-      "type": "ss"
+      "name": "13382@proxy_online_net",
+      "delay_ms": 162,
+      "type": "vmess"
     },
     {
-      "name": "ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍋",
-      "delay_ms": 242,
-      "type": "ss"
+      "name": "13074@proxy_online_net",
+      "delay_ms": 173,
+      "type": "vmess"
     },
     {
-      "name": "🇺🇸232249 | ⚡️Telegram = t.me/SOSkeyNET",
-      "delay_ms": 242,
-      "type": "ss"
+      "name": "node-1433",
+      "delay_ms": 173,
+      "type": "vmess"
     },
     {
-      "name": "@meliproxyy-43",
-      "delay_ms": 246,
-      "type": "ss"
+      "name": "node-1467",
+      "delay_ms": 177,
+      "type": "vmess"
     },
     {
-      "name": "تو کانال نتورلد نباشید قطع میشن@networld_vpn-14",
-      "delay_ms": 247,
-      "type": "ss"
+      "name": "🇨🇦-5",
+      "delay_ms": 180,
+      "type": "vmess"
     },
     {
-      "name": "🇺🇸@FreakConfig-2",
-      "delay_ms": 247,
-      "type": "ss"
+      "name": "@V2rayNPVTConfig-8",
+      "delay_ms": 182,
+      "type": "vmess"
     },
     {
-      "name": "@V2ray_Alpha🐂 5",
-      "delay_ms": 248,
+      "name": "🇺🇸US-198.98.53.130-0281",
+      "delay_ms": 199,
       "type": "ss"
     }
   ]
