@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8927,
-    "LastAnalyzed": "2026-11-28T14:52:29.4101754+00:00",
-    "AnalysisCount": 37,
+    "TotalNodes": 9246,
+    "LastAnalyzed": "2026-11-29T04:55:50.7111733+00:00",
+    "AnalysisCount": 38,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 14,
-    "LastAnalyzed": "2026-11-28T23:12:37.2344233+00:00",
-    "AnalysisCount": 27,
+    "TotalNodes": 16,
+    "LastAnalyzed": "2026-11-29T04:55:50.9846774+00:00",
+    "AnalysisCount": 28,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -93,9 +93,9 @@
     "KnownSubPaths": [
       "sub.txt"
     ],
-    "TotalNodes": 20,
-    "LastAnalyzed": "2026-11-28T14:52:29.8442096+00:00",
-    "AnalysisCount": 20,
+    "TotalNodes": 19,
+    "LastAnalyzed": "2026-11-29T04:55:50.7455121+00:00",
+    "AnalysisCount": 21,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-11-27T15:56:12.1217982+00:00",
-    "AnalysisCount": 13,
+    "LastAnalyzed": "2026-11-29T04:55:51.7689578+00:00",
+    "AnalysisCount": 14,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -266,8 +266,8 @@
       "2025/8/clash.yaml"
     ],
     "TotalNodes": 169,
-    "LastAnalyzed": "2026-11-28T00:55:57.5313971+00:00",
-    "AnalysisCount": 3,
+    "LastAnalyzed": "2026-11-29T04:55:51.3984946+00:00",
+    "AnalysisCount": 4,
     "IsReliable": true
   },
   "nodesfree/nodesfree.github.io": {
@@ -284,8 +284,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-20T06:07:37.0249149+00:00",
-    "AnalysisCount": 2,
+    "LastAnalyzed": "2026-11-29T04:55:50.96797+00:00",
+    "AnalysisCount": 3,
     "IsReliable": false
   },
   "nodesradar/nodesradar-tr": {
@@ -332,9 +332,9 @@
     "KnownSubPaths": [
       "config/mihomo.yaml"
     ],
-    "TotalNodes": 1,
-    "LastAnalyzed": "2026-11-15T03:40:54.4439018+00:00",
-    "AnalysisCount": 1,
+    "TotalNodes": 10,
+    "LastAnalyzed": "2026-11-29T04:55:50.6646774+00:00",
+    "AnalysisCount": 2,
     "IsReliable": true
   },
   "nodesradar/nodesradar-zh": {
@@ -351,8 +351,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-26T16:09:09.4477768+00:00",
-    "AnalysisCount": 5,
+    "LastAnalyzed": "2026-11-29T04:55:51.0887191+00:00",
+    "AnalysisCount": 6,
     "IsReliable": false
   },
   "Billow001/free-nodes-sub": {
@@ -550,9 +550,9 @@
     "KnownSubPaths": [
       "sub.txt"
     ],
-    "TotalNodes": 8778,
-    "LastAnalyzed": "2026-11-28T23:12:37.23442+00:00",
-    "AnalysisCount": 8,
+    "TotalNodes": 8756,
+    "LastAnalyzed": "2026-11-29T04:55:50.6354047+00:00",
+    "AnalysisCount": 9,
     "IsReliable": true
   },
   "zs350235495-ui/tuijian": {
@@ -572,5 +572,18 @@
     "LastAnalyzed": "2026-11-28T14:52:29.1308843+00:00",
     "AnalysisCount": 1,
     "IsReliable": false
+  },
+  "elvisl8/sub-collector": {
+    "FullName": "elvisl8/sub-collector",
+    "Category": 0,
+    "KnownSubPaths": [
+      "out/merged-v2ray.txt",
+      "out/merged-clash.yaml",
+      "out/merged-v2ray-plain.txt"
+    ],
+    "TotalNodes": 200,
+    "LastAnalyzed": "2026-11-29T04:55:51.3873359+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": true
   }
 }

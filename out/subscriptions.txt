@@ -1,2 +1,16 @@
 https://raw.githubusercontent.com/rostamimohammadamin8-dot/v2ray-new-version/main/sub.txt
+https://raw.githubusercontent.com/elvisl8/sub-collector/main/out/merged-v2ray.txt
+https://raw.githubusercontent.com/elvisl8/sub-collector/main/out/merged-clash.yaml
+https://raw.githubusercontent.com/elvisl8/sub-collector/main/out/merged-v2ray-plain.txt
+https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/2026/v2ray.txt
+https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/2025/7/v2ray.txt
+https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/2025/8/clash.yaml
+https://raw.githubusercontent.com/Reconss/free-clash-nodes/main/config/mihomo.yaml
+https://raw.githubusercontent.com/gslege/CloudflareIP/main/Vless.txt
+https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vless.txt
+https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vmess.txt
+https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt
+https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt
+https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt
+https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt
 https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
