@@ -1,68 +1,70 @@
 {
-  "generated_at": "2026-11-29T14:51:57Z",
+  "generated_at": "2026-12-02T09:56:05Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3058,
-  "working": 164,
-  "failed": 2894,
+  "total": 3435,
+  "working": 409,
+  "failed": 3026,
   "by_type": {
-    "vless": 52,
-    "vmess": 50,
-    "trojan": 5,
-    "ss": 52,
-    "hy2": 5
+    "ss": 231,
+    "vmess": 95,
+    "vless": 49,
+    "trojan": 4,
+    "hy2": 28,
+    "ssr": 1,
+    "tuic": 1
   },
   "fastest": [
     {
-      "name": "@tootffarangi🍓-15",
-      "delay_ms": 135,
+      "name": "shadowsocks-1827969041",
+      "delay_ms": 117,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-138.197.89.234-0200",
-      "delay_ms": 136,
+      "name": "shadowsocks-1959049524",
+      "delay_ms": 120,
       "type": "ss"
     },
     {
-      "name": "🇨🇦-6",
-      "delay_ms": 155,
-      "type": "vmess"
-    },
-    {
-      "name": "13382@proxy_online_net",
-      "delay_ms": 162,
-      "type": "vmess"
-    },
-    {
-      "name": "13074@proxy_online_net",
-      "delay_ms": 173,
-      "type": "vmess"
-    },
-    {
-      "name": "node-1433",
-      "delay_ms": 173,
-      "type": "vmess"
-    },
-    {
-      "name": "node-1467",
-      "delay_ms": 177,
-      "type": "vmess"
-    },
-    {
-      "name": "🇨🇦-5",
-      "delay_ms": 180,
-      "type": "vmess"
-    },
-    {
-      "name": "@V2rayNPVTConfig-8",
-      "delay_ms": 182,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸US-198.98.53.130-0281",
-      "delay_ms": 199,
+      "name": "shadowsocks-1827962976",
+      "delay_ms": 124,
       "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1828227588",
+      "delay_ms": 126,
+      "type": "ss"
+    },
+    {
+      "name": "node-1271",
+      "delay_ms": 127,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-1958949299",
+      "delay_ms": 144,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1827963705",
+      "delay_ms": 160,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1827963043",
+      "delay_ms": 178,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1875129452",
+      "delay_ms": 178,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸 SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080",
+      "delay_ms": 197,
+      "type": "ssr"
     }
   ]
 }
