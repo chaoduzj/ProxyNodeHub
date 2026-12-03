@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8987,
-    "LastAnalyzed": "2026-12-02T09:55:55.4501193+00:00",
-    "AnalysisCount": 44,
+    "TotalNodes": 9222,
+    "LastAnalyzed": "2026-12-03T14:17:34.7657417+00:00",
+    "AnalysisCount": 45,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -51,9 +51,9 @@
       "dist/clash.yaml",
       "dist/clash-lite.yaml"
     ],
-    "TotalNodes": 4488,
-    "LastAnalyzed": "2026-11-23T04:36:39.858312+00:00",
-    "AnalysisCount": 13,
+    "TotalNodes": 4461,
+    "LastAnalyzed": "2026-12-03T14:17:36.0212562+00:00",
+    "AnalysisCount": 14,
     "IsReliable": true
   },
   "Pawdroid/Free-servers": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 9,
-    "LastAnalyzed": "2026-12-02T09:55:56.1240479+00:00",
-    "AnalysisCount": 33,
+    "TotalNodes": 10,
+    "LastAnalyzed": "2026-12-03T14:17:34.3099194+00:00",
+    "AnalysisCount": 34,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -93,9 +93,9 @@
     "KnownSubPaths": [
       "sub.txt"
     ],
-    "TotalNodes": 17,
-    "LastAnalyzed": "2026-12-02T09:55:56.0878209+00:00",
-    "AnalysisCount": 26,
+    "TotalNodes": 20,
+    "LastAnalyzed": "2026-12-03T14:17:35.4769543+00:00",
+    "AnalysisCount": 27,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -121,8 +121,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-13T12:43:18.423228+00:00",
-    "AnalysisCount": 1,
+    "LastAnalyzed": "2026-12-03T14:17:36.0226454+00:00",
+    "AnalysisCount": 2,
     "IsReliable": false
   },
   "lerjtl/Testfree": {
@@ -130,8 +130,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-20T19:23:48.0510791+00:00",
-    "AnalysisCount": 4,
+    "LastAnalyzed": "2026-12-03T14:17:35.8167764+00:00",
+    "AnalysisCount": 5,
     "IsReliable": false
   },
   "v2raydog-node/free-nodes": {
@@ -432,8 +432,8 @@
       "sub"
     ],
     "TotalNodes": 4,
-    "LastAnalyzed": "2026-12-01T08:23:42.3364281+00:00",
-    "AnalysisCount": 3,
+    "LastAnalyzed": "2026-12-03T14:17:34.9077003+00:00",
+    "AnalysisCount": 4,
     "IsReliable": true
   },
   "bubu629/free-aiptv-global-channels-solana-vpn--nodes-tv-tv6868-v2ray-vless-shadow": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 331,
-    "LastAnalyzed": "2026-12-01T08:23:41.6286894+00:00",
-    "AnalysisCount": 4,
+    "TotalNodes": 43,
+    "LastAnalyzed": "2026-12-03T14:17:34.5862284+00:00",
+    "AnalysisCount": 5,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -551,8 +551,8 @@
       "sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-02T09:55:55.2378764+00:00",
-    "AnalysisCount": 15,
+    "LastAnalyzed": "2026-12-03T14:17:34.2500218+00:00",
+    "AnalysisCount": 16,
     "IsReliable": false
   },
   "zs350235495-ui/tuijian": {
@@ -593,9 +593,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1912,
-    "LastAnalyzed": "2026-12-02T09:55:55.2410609+00:00",
-    "AnalysisCount": 3,
+    "TotalNodes": 1817,
+    "LastAnalyzed": "2026-12-03T14:17:35.4413206+00:00",
+    "AnalysisCount": 4,
     "IsReliable": true
   },
   "KillerKingSolo/RealityHop": {

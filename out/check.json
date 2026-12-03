@@ -1,70 +1,69 @@
 {
-  "generated_at": "2026-12-02T09:56:05Z",
+  "generated_at": "2026-12-03T14:17:46Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3435,
-  "working": 409,
-  "failed": 3026,
+  "total": 3292,
+  "working": 404,
+  "failed": 2888,
   "by_type": {
-    "ss": 231,
-    "vmess": 95,
-    "vless": 49,
-    "trojan": 4,
-    "hy2": 28,
-    "ssr": 1,
-    "tuic": 1
+    "ss": 194,
+    "vmess": 118,
+    "hy2": 35,
+    "vless": 52,
+    "trojan": 3,
+    "ssr": 2
   },
   "fastest": [
     {
-      "name": "shadowsocks-1827969041",
-      "delay_ms": 117,
+      "name": "@VEGAAS_VPN",
+      "delay_ms": 159,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959049524",
-      "delay_ms": 120,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1827962976",
-      "delay_ms": 124,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1828227588",
-      "delay_ms": 126,
-      "type": "ss"
-    },
-    {
-      "name": "node-1271",
-      "delay_ms": 127,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-1958949299",
-      "delay_ms": 144,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1827963705",
-      "delay_ms": 160,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1827963043",
+      "name": "shadowsocks-2059002724",
       "delay_ms": 178,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1875129452",
-      "delay_ms": 178,
+      "name": "shadowsocks-1827146122",
+      "delay_ms": 181,
       "type": "ss"
     },
     {
-      "name": "🇺🇸 SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080",
-      "delay_ms": 197,
-      "type": "ssr"
+      "name": "shadowsocks-2066778717",
+      "delay_ms": 184,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1959019486",
+      "delay_ms": 185,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1959069397",
+      "delay_ms": 188,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2049963432",
+      "delay_ms": 188,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1959070404",
+      "delay_ms": 189,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1959020483",
+      "delay_ms": 190,
+      "type": "ss"
+    },
+    {
+      "name": "13180@proxy_online_net",
+      "delay_ms": 191,
+      "type": "ss"
     }
   ]
 }
