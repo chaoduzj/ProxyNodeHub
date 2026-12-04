@@ -1,68 +1,67 @@
 {
-  "generated_at": "2026-12-03T14:17:46Z",
+  "generated_at": "2026-12-04T09:27:59Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3292,
-  "working": 404,
-  "failed": 2888,
+  "total": 3334,
+  "working": 562,
+  "failed": 2772,
   "by_type": {
-    "ss": 194,
-    "vmess": 118,
-    "hy2": 35,
-    "vless": 52,
-    "trojan": 3,
-    "ssr": 2
+    "ss": 344,
+    "vless": 62,
+    "vmess": 106,
+    "trojan": 4,
+    "hy2": 46
   },
   "fastest": [
     {
-      "name": "@VEGAAS_VPN",
-      "delay_ms": 159,
+      "name": "node-404",
+      "delay_ms": 141,
+      "type": "vmess"
+    },
+    {
+      "name": "vless-1828405282",
+      "delay_ms": 182,
+      "type": "vless"
+    },
+    {
+      "name": "🇺🇸US-149.40.57.134-0222",
+      "delay_ms": 182,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2059002724",
-      "delay_ms": 178,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1827146122",
-      "delay_ms": 181,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2066778717",
-      "delay_ms": 184,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1959019486",
+      "name": "🇺🇸US-15.204.233.41-0295",
       "delay_ms": 185,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959069397",
-      "delay_ms": 188,
+      "name": "🇺🇸US-149.40.57.138-0211",
+      "delay_ms": 186,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2049963432",
-      "delay_ms": 188,
+      "name": "🇺🇸[www.v2nodes.com] ss-US-1615...",
+      "delay_ms": 192,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959070404",
-      "delay_ms": 189,
+      "name": "shadowsocks-2059002721",
+      "delay_ms": 193,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959020483",
-      "delay_ms": 190,
+      "name": "node-444",
+      "delay_ms": 194,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-1959048522",
+      "delay_ms": 203,
       "type": "ss"
     },
     {
-      "name": "13180@proxy_online_net",
-      "delay_ms": 191,
+      "name": "🇺🇸US-172.111.38.72-0251",
+      "delay_ms": 203,
       "type": "ss"
     }
   ]
