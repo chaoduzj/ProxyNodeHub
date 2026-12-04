@@ -1,67 +1,68 @@
 {
-  "generated_at": "2026-12-04T09:27:59Z",
+  "generated_at": "2026-12-04T20:11:32Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3334,
-  "working": 562,
-  "failed": 2772,
+  "total": 3065,
+  "working": 436,
+  "failed": 2629,
   "by_type": {
-    "ss": 344,
-    "vless": 62,
-    "vmess": 106,
-    "trojan": 4,
-    "hy2": 46
+    "ss": 225,
+    "hy2": 37,
+    "trojan": 5,
+    "vless": 58,
+    "vmess": 110,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "node-404",
-      "delay_ms": 141,
-      "type": "vmess"
-    },
-    {
-      "name": "vless-1828405282",
-      "delay_ms": 182,
+      "name": "🇺🇸235663",
+      "delay_ms": 129,
       "type": "vless"
     },
     {
-      "name": "🇺🇸US-149.40.57.134-0222",
-      "delay_ms": 182,
+      "name": "@vpnbaz-6",
+      "delay_ms": 136,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-15.204.233.41-0295",
-      "delay_ms": 185,
+      "name": "Telegram%@VPNConnectd",
+      "delay_ms": 139,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-149.40.57.138-0211",
-      "delay_ms": 186,
+      "name": "shadowsocks-1959069397",
+      "delay_ms": 141,
       "type": "ss"
     },
     {
-      "name": "🇺🇸[www.v2nodes.com] ss-US-1615...",
-      "delay_ms": 192,
+      "name": "shadowsocks-2066778717",
+      "delay_ms": 148,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2059002721",
-      "delay_ms": 193,
+      "name": "shadowsocks-1959047521",
+      "delay_ms": 154,
       "type": "ss"
     },
     {
-      "name": "node-444",
-      "delay_ms": 194,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-1959048522",
-      "delay_ms": 203,
+      "name": "@FXxNET⚡️-5",
+      "delay_ms": 156,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-172.111.38.72-0251",
-      "delay_ms": 203,
+      "name": "shadowsocks-2077042400",
+      "delay_ms": 158,
+      "type": "ss"
+    },
+    {
+      "name": "4Mohsen-3283",
+      "delay_ms": 163,
+      "type": "ssr"
+    },
+    {
+      "name": "🇺🇸US-138.197.89.234-0476",
+      "delay_ms": 164,
       "type": "ss"
     }
   ]
