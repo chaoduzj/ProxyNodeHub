@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8910,
-    "LastAnalyzed": "2026-12-04T20:11:21.6998538+00:00",
-    "AnalysisCount": 47,
+    "TotalNodes": 9093,
+    "LastAnalyzed": "2026-12-05T05:32:11.1684762+00:00",
+    "AnalysisCount": 48,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 6,
-    "LastAnalyzed": "2026-12-04T20:11:21.2284591+00:00",
-    "AnalysisCount": 36,
+    "TotalNodes": 10,
+    "LastAnalyzed": "2026-12-05T05:32:12.5645264+00:00",
+    "AnalysisCount": 37,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -103,8 +103,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-30T05:33:09.6295009+00:00",
-    "AnalysisCount": 2,
+    "LastAnalyzed": "2026-12-05T05:32:11.1384971+00:00",
+    "AnalysisCount": 3,
     "IsReliable": false
   },
   "free-proxy-nodes/free-nodes": {
@@ -112,8 +112,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-30T05:33:09.6726097+00:00",
-    "AnalysisCount": 2,
+    "LastAnalyzed": "2026-12-05T05:32:12.0170596+00:00",
+    "AnalysisCount": 3,
     "IsReliable": false
   },
   "skka3134/Free-servers": {
@@ -266,8 +266,8 @@
       "2025/8/clash.yaml"
     ],
     "TotalNodes": 169,
-    "LastAnalyzed": "2026-11-29T04:55:51.3984946+00:00",
-    "AnalysisCount": 4,
+    "LastAnalyzed": "2026-12-05T05:32:11.1385045+00:00",
+    "AnalysisCount": 5,
     "IsReliable": true
   },
   "nodesfree/nodesfree.github.io": {
@@ -284,8 +284,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-29T04:55:50.96797+00:00",
-    "AnalysisCount": 3,
+    "LastAnalyzed": "2026-12-05T05:32:12.0940153+00:00",
+    "AnalysisCount": 4,
     "IsReliable": false
   },
   "nodesradar/nodesradar-tr": {
@@ -386,8 +386,8 @@
       "9PB"
     ],
     "TotalNodes": 90,
-    "LastAnalyzed": "2026-12-04T09:27:50.626171+00:00",
-    "AnalysisCount": 4,
+    "LastAnalyzed": "2026-12-04T20:11:22.8439307+00:00",
+    "AnalysisCount": 5,
     "IsReliable": true
   },
   "rtwo2/FastNodes": {
@@ -551,8 +551,8 @@
       "sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-04T20:11:21.2960799+00:00",
-    "AnalysisCount": 18,
+    "LastAnalyzed": "2026-12-05T05:32:11.1385083+00:00",
+    "AnalysisCount": 19,
     "IsReliable": false
   },
   "zs350235495-ui/tuijian": {
@@ -593,9 +593,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1785,
-    "LastAnalyzed": "2026-12-04T20:11:21.3379015+00:00",
-    "AnalysisCount": 6,
+    "TotalNodes": 1701,
+    "LastAnalyzed": "2026-12-05T05:32:12.5096569+00:00",
+    "AnalysisCount": 7,
     "IsReliable": true
   },
   "KillerKingSolo/RealityHop": {
@@ -633,5 +633,14 @@
     "LastAnalyzed": "2026-12-04T09:27:50.3728342+00:00",
     "AnalysisCount": 1,
     "IsReliable": true
+  },
+  "crashgfw/free-airport-nodes": {
+    "FullName": "crashgfw/free-airport-nodes",
+    "Category": 0,
+    "KnownSubPaths": [],
+    "TotalNodes": 0,
+    "LastAnalyzed": "2026-12-05T05:32:11.9616812+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": false
   }
 }
