@@ -1,68 +1,69 @@
 {
-  "generated_at": "2026-12-05T14:59:52Z",
+  "generated_at": "2026-12-05T23:42:09Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3779,
-  "working": 570,
-  "failed": 3209,
+  "total": 10540,
+  "working": 1860,
+  "failed": 8680,
   "by_type": {
-    "ss": 296,
-    "vmess": 153,
-    "vless": 79,
-    "hy2": 33,
-    "trojan": 8,
-    "tuic": 1
+    "ss": 1380,
+    "vmess": 166,
+    "trojan": 117,
+    "vless": 164,
+    "hy2": 31,
+    "tuic": 1,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "shadowsocks-2059002721",
-      "delay_ms": 194,
+      "name": "@ConfigV2RayNG-12",
+      "delay_ms": 370,
       "type": "ss"
     },
     {
-      "name": "SS-20ms-192",
-      "delay_ms": 208,
+      "name": "🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱",
+      "delay_ms": 371,
       "type": "ss"
     },
     {
-      "name": "SS-20ms-190",
-      "delay_ms": 210,
+      "name": "Channel : @Daily_Configs-3",
+      "delay_ms": 401,
       "type": "ss"
     },
     {
-      "name": "SS-21ms-196",
-      "delay_ms": 210,
+      "name": "@Selinc-17",
+      "delay_ms": 498,
+      "type": "trojan"
+    },
+    {
+      "name": "@fastkanfig | ط³ط±ظˆط± 2",
+      "delay_ms": 498,
+      "type": "trojan"
+    },
+    {
+      "name": "@i10VPN⁵-3",
+      "delay_ms": 498,
+      "type": "trojan"
+    },
+    {
+      "name": "@ConfigV2RayNG 🇺🇸",
+      "delay_ms": 508,
       "type": "ss"
     },
     {
-      "name": "SS-17ms-184",
-      "delay_ms": 212,
+      "name": "🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-8",
+      "delay_ms": 513,
       "type": "ss"
     },
     {
-      "name": "SS-16ms-183",
-      "delay_ms": 232,
+      "name": "@AZARBAYJAB1-2",
+      "delay_ms": 523,
       "type": "ss"
     },
     {
-      "name": "SS-2ms-180",
-      "delay_ms": 232,
-      "type": "ss"
-    },
-    {
-      "name": "@ghand_sheken-2",
-      "delay_ms": 241,
-      "type": "ss"
-    },
-    {
-      "name": "@i10VPN¹-2",
-      "delay_ms": 243,
-      "type": "ss"
-    },
-    {
-      "name": "SS-22ms-199",
-      "delay_ms": 252,
+      "name": "@Shh_Proxy-New²-2",
+      "delay_ms": 523,
       "type": "ss"
     }
   ]

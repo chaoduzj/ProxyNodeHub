@@ -1,10 +1,4 @@
-https://raw.githubusercontent.com/Vanic24/VPN/main/MIX
-https://raw.githubusercontent.com/Vanic24/VPN/main/Sub3
-https://raw.githubusercontent.com/Vanic24/VPN/main/8EB
-https://raw.githubusercontent.com/Vanic24/VPN/main/9PB
-https://raw.githubusercontent.com/xyfqzy/free-nodes/main/docs/subscriptions/base64.txt
-https://raw.githubusercontent.com/xyfqzy/free-nodes/main/docs/subscriptions/clash.yaml
-https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/ss.txt
+https://raw.githubusercontent.com/rostamimohammadamin8-dot/v2ray-new-version/main/sub.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt
@@ -17,10 +11,5 @@ https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vm
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt
-https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.txt
-https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml
-https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou.txt
-https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml
-https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt
 https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt
 https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
