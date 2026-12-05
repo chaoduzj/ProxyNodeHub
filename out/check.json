@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-05T05:32:21Z",
+  "generated_at": "2026-12-05T14:59:52Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3538,
-  "working": 418,
-  "failed": 3120,
+  "total": 3779,
+  "working": 570,
+  "failed": 3209,
   "by_type": {
-    "hy2": 34,
-    "ss": 224,
-    "vless": 49,
-    "vmess": 104,
-    "trojan": 6,
+    "ss": 296,
+    "vmess": 153,
+    "vless": 79,
+    "hy2": 33,
+    "trojan": 8,
     "tuic": 1
   },
   "fastest": [
     {
-      "name": "@V2ray_Alpha🐂",
-      "delay_ms": 111,
+      "name": "shadowsocks-2059002721",
+      "delay_ms": 194,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-138.197.89.234-0108",
-      "delay_ms": 112,
+      "name": "SS-20ms-192",
+      "delay_ms": 208,
       "type": "ss"
     },
     {
-      "name": "@proxy_online_net",
-      "delay_ms": 120,
+      "name": "SS-20ms-190",
+      "delay_ms": 210,
       "type": "ss"
     },
     {
-      "name": "@ConfigV2RayNG-15",
-      "delay_ms": 159,
+      "name": "SS-21ms-196",
+      "delay_ms": 210,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2059002724",
-      "delay_ms": 162,
+      "name": "SS-17ms-184",
+      "delay_ms": 212,
       "type": "ss"
     },
     {
-      "name": "@VPsave-15",
-      "delay_ms": 163,
+      "name": "SS-16ms-183",
+      "delay_ms": 232,
       "type": "ss"
     },
     {
-      "name": "@i10VPN³",
-      "delay_ms": 163,
+      "name": "SS-2ms-180",
+      "delay_ms": 232,
       "type": "ss"
     },
     {
-      "name": "node-246",
-      "delay_ms": 173,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-1959019486",
-      "delay_ms": 173,
+      "name": "@ghand_sheken-2",
+      "delay_ms": 241,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1957196928",
-      "delay_ms": 176,
+      "name": "@i10VPN¹-2",
+      "delay_ms": 243,
+      "type": "ss"
+    },
+    {
+      "name": "SS-22ms-199",
+      "delay_ms": 252,
       "type": "ss"
     }
   ]
