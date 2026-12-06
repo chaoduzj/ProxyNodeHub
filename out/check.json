@@ -1,69 +1,67 @@
 {
-  "generated_at": "2026-12-05T23:42:09Z",
+  "generated_at": "2026-12-06T05:11:04Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 10540,
-  "working": 1860,
-  "failed": 8680,
+  "total": 2854,
+  "working": 250,
+  "failed": 2604,
   "by_type": {
-    "ss": 1380,
-    "vmess": 166,
-    "trojan": 117,
-    "vless": 164,
-    "hy2": 31,
-    "tuic": 1,
-    "ssr": 1
+    "vless": 47,
+    "vmess": 62,
+    "trojan": 8,
+    "ss": 119,
+    "hy2": 14
   },
   "fastest": [
     {
-      "name": "@ConfigV2RayNG-12",
-      "delay_ms": 370,
-      "type": "ss"
+      "name": "🇺🇸-29",
+      "delay_ms": 150,
+      "type": "vmess"
     },
     {
-      "name": "🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱",
-      "delay_ms": 371,
-      "type": "ss"
-    },
-    {
-      "name": "Channel : @Daily_Configs-3",
-      "delay_ms": 401,
-      "type": "ss"
-    },
-    {
-      "name": "@Selinc-17",
-      "delay_ms": 498,
+      "name": "🇺🇸-33",
+      "delay_ms": 170,
       "type": "trojan"
     },
     {
-      "name": "@fastkanfig | ط³ط±ظˆط± 2",
-      "delay_ms": 498,
-      "type": "trojan"
+      "name": "13382@proxy_online_net",
+      "delay_ms": 176,
+      "type": "vmess"
     },
     {
-      "name": "@i10VPN⁵-3",
-      "delay_ms": 498,
-      "type": "trojan"
+      "name": "node-1167",
+      "delay_ms": 180,
+      "type": "vmess"
     },
     {
-      "name": "@ConfigV2RayNG 🇺🇸",
-      "delay_ms": 508,
+      "name": "node-1214",
+      "delay_ms": 183,
+      "type": "vmess"
+    },
+    {
+      "name": "Tel-@ProxyMtAlpha🐩",
+      "delay_ms": 184,
       "type": "ss"
     },
     {
-      "name": "🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-8",
-      "delay_ms": 513,
+      "name": "Tel@MARAMBASHI-6",
+      "delay_ms": 184,
       "type": "ss"
     },
     {
-      "name": "@AZARBAYJAB1-2",
-      "delay_ms": 523,
+      "name": "تو-2",
+      "delay_ms": 186,
       "type": "ss"
     },
     {
-      "name": "@Shh_Proxy-New²-2",
-      "delay_ms": 523,
+      "name": "node-1165",
+      "delay_ms": 187,
+      "type": "vmess"
+    },
+    {
+      "name": "IRAN_V2PING@",
+      "delay_ms": 192,
       "type": "ss"
     }
   ]
