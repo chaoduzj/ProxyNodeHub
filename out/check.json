@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-06T05:11:04Z",
+  "generated_at": "2026-12-06T14:59:24Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 2854,
-  "working": 250,
-  "failed": 2604,
+  "total": 6283,
+  "working": 1064,
+  "failed": 5219,
   "by_type": {
-    "vless": 47,
-    "vmess": 62,
-    "trojan": 8,
-    "ss": 119,
-    "hy2": 14
+    "ss": 655,
+    "vless": 134,
+    "vmess": 149,
+    "trojan": 92,
+    "hy2": 34
   },
   "fastest": [
     {
-      "name": "🇺🇸-29",
-      "delay_ms": 150,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸-33",
-      "delay_ms": 170,
+      "name": "@cnetvpn рҹҮ№рҹҮ·",
+      "delay_ms": 46,
       "type": "trojan"
     },
     {
-      "name": "13382@proxy_online_net",
-      "delay_ms": 176,
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-587",
+      "delay_ms": 83,
+      "type": "trojan"
+    },
+    {
+      "name": "node-9218",
+      "delay_ms": 103,
       "type": "vmess"
     },
     {
-      "name": "node-1167",
-      "delay_ms": 180,
-      "type": "vmess"
-    },
-    {
-      "name": "node-1214",
-      "delay_ms": 183,
-      "type": "vmess"
-    },
-    {
-      "name": "Tel-@ProxyMtAlpha🐩",
-      "delay_ms": 184,
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-73",
+      "delay_ms": 107,
       "type": "ss"
     },
     {
-      "name": "Tel@MARAMBASHI-6",
-      "delay_ms": 184,
+      "name": "CA 🇨🇦 | @Raydikalx | 5FDB94",
+      "delay_ms": 113,
+      "type": "vless"
+    },
+    {
+      "name": "shadowsocks-1870576345",
+      "delay_ms": 123,
       "type": "ss"
     },
     {
-      "name": "تو-2",
-      "delay_ms": 186,
-      "type": "ss"
+      "name": "@pass_net 1-2",
+      "delay_ms": 126,
+      "type": "trojan"
     },
     {
-      "name": "node-1165",
-      "delay_ms": 187,
-      "type": "vmess"
+      "name": "@OutlineReleasedKey-10",
+      "delay_ms": 128,
+      "type": "trojan"
     },
     {
-      "name": "IRAN_V2PING@",
-      "delay_ms": 192,
-      "type": "ss"
+      "name": "@pass_net 1-3",
+      "delay_ms": 131,
+      "type": "trojan"
+    },
+    {
+      "name": "@pass_net 3",
+      "delay_ms": 134,
+      "type": "trojan"
     }
   ]
 }
