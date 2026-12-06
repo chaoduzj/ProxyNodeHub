@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 9168,
-    "LastAnalyzed": "2026-12-06T14:59:13.0008318+00:00",
-    "AnalysisCount": 52,
+    "TotalNodes": 8870,
+    "LastAnalyzed": "2026-12-06T23:48:29.6512896+00:00",
+    "AnalysisCount": 53,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -63,8 +63,8 @@
       "sub"
     ],
     "TotalNodes": 13,
-    "LastAnalyzed": "2026-12-06T14:59:13.6865807+00:00",
-    "AnalysisCount": 41,
+    "LastAnalyzed": "2026-12-06T23:48:30.1804171+00:00",
+    "AnalysisCount": 42,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -94,8 +94,8 @@
       "sub.txt"
     ],
     "TotalNodes": 19,
-    "LastAnalyzed": "2026-12-06T14:59:13.0045525+00:00",
-    "AnalysisCount": 32,
+    "LastAnalyzed": "2026-12-06T23:48:29.5756086+00:00",
+    "AnalysisCount": 33,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-06T14:59:14.5909525+00:00",
-    "AnalysisCount": 22,
+    "LastAnalyzed": "2026-12-06T23:48:30.2289011+00:00",
+    "AnalysisCount": 23,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -176,8 +176,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-06T05:10:53.5667762+00:00",
-    "AnalysisCount": 38,
+    "LastAnalyzed": "2026-12-06T23:48:30.5205781+00:00",
+    "AnalysisCount": 39,
     "IsReliable": false
   },
   "nodesradar/nodesradar-my": {
@@ -185,8 +185,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-06T05:10:54.5294022+00:00",
-    "AnalysisCount": 38,
+    "LastAnalyzed": "2026-12-06T23:48:30.4272202+00:00",
+    "AnalysisCount": 39,
     "IsReliable": false
   },
   "nodesradar/nodesradar-id": {
@@ -194,8 +194,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-06T05:10:54.639285+00:00",
-    "AnalysisCount": 34,
+    "LastAnalyzed": "2026-12-06T23:48:30.5130122+00:00",
+    "AnalysisCount": 35,
     "IsReliable": false
   },
   "nodesradar/nodesradar-vi": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 200,
-    "LastAnalyzed": "2026-12-06T14:59:12.993808+00:00",
-    "AnalysisCount": 8,
+    "TotalNodes": 214,
+    "LastAnalyzed": "2026-12-06T23:48:29.5456976+00:00",
+    "AnalysisCount": 9,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -551,8 +551,8 @@
       "sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-06T14:59:12.8581293+00:00",
-    "AnalysisCount": 23,
+    "LastAnalyzed": "2026-12-06T23:48:29.431473+00:00",
+    "AnalysisCount": 24,
     "IsReliable": false
   },
   "zs350235495-ui/tuijian": {
@@ -593,9 +593,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1783,
-    "LastAnalyzed": "2026-12-06T14:59:13.6608494+00:00",
-    "AnalysisCount": 10,
+    "TotalNodes": 1778,
+    "LastAnalyzed": "2026-12-06T23:48:30.0697717+00:00",
+    "AnalysisCount": 11,
     "IsReliable": true
   },
   "KillerKingSolo/RealityHop": {

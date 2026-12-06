@@ -1,68 +1,69 @@
 {
-  "generated_at": "2026-12-06T14:59:24Z",
+  "generated_at": "2026-12-06T23:48:38Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 6283,
-  "working": 1064,
-  "failed": 5219,
+  "total": 3364,
+  "working": 640,
+  "failed": 2724,
   "by_type": {
-    "ss": 655,
-    "vless": 134,
-    "vmess": 149,
-    "trojan": 92,
-    "hy2": 34
+    "vless": 110,
+    "vmess": 210,
+    "trojan": 9,
+    "hy2": 45,
+    "ss": 265,
+    "tuic": 1
   },
   "fastest": [
     {
-      "name": "@cnetvpn рҹҮ№рҹҮ·",
-      "delay_ms": 46,
-      "type": "trojan"
+      "name": "shadowsocks-1959049524",
+      "delay_ms": 170,
+      "type": "ss"
     },
     {
-      "name": "🔥Join+Telegram:@Farah_VPN🟣-587",
-      "delay_ms": 83,
-      "type": "trojan"
-    },
-    {
-      "name": "node-9218",
-      "delay_ms": 103,
+      "name": "node-2007",
+      "delay_ms": 225,
       "type": "vmess"
     },
     {
-      "name": "🔥Join+Telegram:@Farah_VPN🟣-73",
-      "delay_ms": 107,
+      "name": "🇺🇸-27",
+      "delay_ms": 247,
+      "type": "vmess"
+    },
+    {
+      "name": "VMESS-167ms-009",
+      "delay_ms": 250,
+      "type": "vmess"
+    },
+    {
+      "name": "🇺🇸US-138.197.89.234-0236",
+      "delay_ms": 256,
       "type": "ss"
     },
     {
-      "name": "CA 🇨🇦 | @Raydikalx | 5FDB94",
-      "delay_ms": 113,
+      "name": "تو",
+      "delay_ms": 265,
+      "type": "ss"
+    },
+    {
+      "name": "🇨🇦-6",
+      "delay_ms": 267,
+      "type": "vmess"
+    },
+    {
+      "name": "13131@proxy_online_net",
+      "delay_ms": 270,
+      "type": "vmess"
+    },
+    {
+      "name": "🇨🇦-5",
+      "delay_ms": 271,
+      "type": "vmess"
+    },
+    {
+      "name": "@tootffarangi🍓-2",
+      "delay_ms": 280,
       "type": "vless"
-    },
-    {
-      "name": "shadowsocks-1870576345",
-      "delay_ms": 123,
-      "type": "ss"
-    },
-    {
-      "name": "@pass_net 1-2",
-      "delay_ms": 126,
-      "type": "trojan"
-    },
-    {
-      "name": "@OutlineReleasedKey-10",
-      "delay_ms": 128,
-      "type": "trojan"
-    },
-    {
-      "name": "@pass_net 1-3",
-      "delay_ms": 131,
-      "type": "trojan"
-    },
-    {
-      "name": "@pass_net 3",
-      "delay_ms": 134,
-      "type": "trojan"
     }
   ]
 }
