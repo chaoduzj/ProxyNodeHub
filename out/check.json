@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-06T23:48:38Z",
+  "generated_at": "2026-12-07T05:36:33Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3364,
-  "working": 640,
-  "failed": 2724,
+  "total": 10512,
+  "working": 1888,
+  "failed": 8624,
   "by_type": {
-    "vless": 110,
-    "vmess": 210,
-    "trojan": 9,
-    "hy2": 45,
-    "ss": 265,
-    "tuic": 1
+    "ss": 1458,
+    "vmess": 181,
+    "vless": 124,
+    "hy2": 27,
+    "trojan": 97,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "shadowsocks-1959049524",
-      "delay_ms": 170,
-      "type": "ss"
-    },
-    {
-      "name": "node-2007",
-      "delay_ms": 225,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸-27",
-      "delay_ms": 247,
-      "type": "vmess"
-    },
-    {
-      "name": "VMESS-167ms-009",
-      "delay_ms": 250,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸US-138.197.89.234-0236",
-      "delay_ms": 256,
-      "type": "ss"
-    },
-    {
-      "name": "تو",
-      "delay_ms": 265,
-      "type": "ss"
-    },
-    {
-      "name": "🇨🇦-6",
-      "delay_ms": 267,
-      "type": "vmess"
-    },
-    {
-      "name": "13131@proxy_online_net",
-      "delay_ms": 270,
-      "type": "vmess"
-    },
-    {
-      "name": "🇨🇦-5",
+      "name": "@i10VPN⁵-3",
       "delay_ms": 271,
-      "type": "vmess"
+      "type": "trojan"
     },
     {
-      "name": "@tootffarangi🍓-2",
-      "delay_ms": 280,
-      "type": "vless"
+      "name": "@OutlineReleasedKey-3",
+      "delay_ms": 363,
+      "type": "ss"
+    },
+    {
+      "name": "@Shh_Proxy-New⁸-4",
+      "delay_ms": 381,
+      "type": "ss"
+    },
+    {
+      "name": "@i10VPN⁶",
+      "delay_ms": 381,
+      "type": "ss"
+    },
+    {
+      "name": "@i10VPN²",
+      "delay_ms": 386,
+      "type": "ss"
+    },
+    {
+      "name": "@Selinc-9",
+      "delay_ms": 387,
+      "type": "ss"
+    },
+    {
+      "name": "canfingV2rayNG-74",
+      "delay_ms": 402,
+      "type": "trojan"
+    },
+    {
+      "name": "🇺🇸 4@shadowsockskeys",
+      "delay_ms": 443,
+      "type": "ss"
+    },
+    {
+      "name": "@Nexus_Panell چنل تلگرام-15",
+      "delay_ms": 496,
+      "type": "ss"
+    },
+    {
+      "name": "@V2raySaman-55",
+      "delay_ms": 507,
+      "type": "ss"
     }
   ]
 }
