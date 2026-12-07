@@ -1,68 +1,69 @@
 {
-  "generated_at": "2026-12-07T05:36:33Z",
+  "generated_at": "2026-12-07T18:04:07Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 10512,
-  "working": 1888,
-  "failed": 8624,
+  "total": 3751,
+  "working": 474,
+  "failed": 3277,
   "by_type": {
-    "ss": 1458,
-    "vmess": 181,
-    "vless": 124,
-    "hy2": 27,
-    "trojan": 97,
-    "ssr": 1
+    "ss": 252,
+    "vmess": 134,
+    "vless": 46,
+    "trojan": 8,
+    "hy2": 32,
+    "ssr": 1,
+    "tuic": 1
   },
   "fastest": [
     {
-      "name": "@i10VPN⁵-3",
-      "delay_ms": 271,
-      "type": "trojan"
-    },
-    {
-      "name": "@OutlineReleasedKey-3",
-      "delay_ms": 363,
+      "name": "🇺🇸US-84.20.27.183-0116",
+      "delay_ms": 135,
       "type": "ss"
     },
     {
-      "name": "@Shh_Proxy-New⁸-4",
-      "delay_ms": 381,
+      "name": "@Nexus_Panell",
+      "delay_ms": 156,
       "type": "ss"
     },
     {
-      "name": "@i10VPN⁶",
-      "delay_ms": 381,
+      "name": "@V2raySaman",
+      "delay_ms": 186,
       "type": "ss"
     },
     {
-      "name": "@i10VPN²",
-      "delay_ms": 386,
+      "name": "🇺🇸US-45.86.51.18-0114",
+      "delay_ms": 187,
       "type": "ss"
     },
     {
-      "name": "@Selinc-9",
-      "delay_ms": 387,
+      "name": "shadowsocks-1870576149",
+      "delay_ms": 211,
       "type": "ss"
     },
     {
-      "name": "canfingV2rayNG-74",
-      "delay_ms": 402,
-      "type": "trojan"
-    },
-    {
-      "name": "🇺🇸 4@shadowsockskeys",
-      "delay_ms": 443,
+      "name": "channel_@networld_vpn",
+      "delay_ms": 217,
       "type": "ss"
     },
     {
-      "name": "@Nexus_Panell چنل تلگرام-15",
-      "delay_ms": 496,
+      "name": "shadowsocks-1827147377",
+      "delay_ms": 221,
       "type": "ss"
     },
     {
-      "name": "@V2raySaman-55",
-      "delay_ms": 507,
+      "name": "13088@proxy_online_net",
+      "delay_ms": 236,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸US_18|116KB/s|A004-260618 [c0fef97b2543]",
+      "delay_ms": 236,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸US-172.111.38.72-0185",
+      "delay_ms": 237,
       "type": "ss"
     }
   ]
