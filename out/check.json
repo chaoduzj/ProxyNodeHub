@@ -1,67 +1,67 @@
 {
-  "generated_at": "2026-12-08T09:18:02Z",
+  "generated_at": "2026-12-09T08:56:16Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3802,
-  "working": 374,
-  "failed": 3428,
+  "total": 3211,
+  "working": 433,
+  "failed": 2778,
   "by_type": {
-    "vless": 28,
-    "vmess": 135,
-    "trojan": 9,
-    "hy2": 35,
-    "ss": 167
+    "vmess": 101,
+    "vless": 47,
+    "trojan": 20,
+    "hy2": 53,
+    "ss": 212
   },
   "fastest": [
     {
-      "name": "vless-1828656714",
-      "delay_ms": 97,
-      "type": "vless"
+      "name": "FREE-US-au-745f50",
+      "delay_ms": 194,
+      "type": "trojan"
     },
     {
-      "name": "shadowsocks-2072374957",
-      "delay_ms": 117,
+      "name": "FREE-US-au-c3f311",
+      "delay_ms": 198,
+      "type": "trojan"
+    },
+    {
+      "name": "🇨🇦238457",
+      "delay_ms": 208,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959069397",
-      "delay_ms": 121,
+      "name": "@OutlineReleasedKey #7",
+      "delay_ms": 211,
+      "type": "hy2"
+    },
+    {
+      "name": "@vpnsal-3",
+      "delay_ms": 213,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1957196934",
-      "delay_ms": 125,
+      "name": "🇺🇸US-198.98.53.130-4797",
+      "delay_ms": 218,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2049963432",
-      "delay_ms": 126,
+      "name": "shadowsocks-1959023489",
+      "delay_ms": 219,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2059002724",
-      "delay_ms": 127,
+      "name": "@TGRVPN",
+      "delay_ms": 222,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2049963431",
-      "delay_ms": 130,
+      "name": "@AZARBAYJB1",
+      "delay_ms": 225,
       "type": "ss"
     },
     {
-      "name": "node-504",
-      "delay_ms": 132,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-2066778717",
-      "delay_ms": 132,
-      "type": "ss"
-    },
-    {
-      "name": "node-453",
-      "delay_ms": 133,
+      "name": "@V2rayNPVTConfig-10",
+      "delay_ms": 239,
       "type": "vmess"
     }
   ]
