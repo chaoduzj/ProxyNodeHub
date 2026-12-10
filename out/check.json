@@ -1,68 +1,67 @@
 {
-  "generated_at": "2026-12-10T02:05:38Z",
+  "generated_at": "2026-12-10T21:44:43Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 12100,
-  "working": 1150,
-  "failed": 10950,
+  "total": 6694,
+  "working": 983,
+  "failed": 5711,
   "by_type": {
-    "hy2": 65,
-    "trojan": 27,
-    "ss": 633,
-    "vless": 202,
-    "vmess": 222,
-    "ssr": 1
+    "ss": 589,
+    "vmess": 194,
+    "vless": 84,
+    "trojan": 79,
+    "hy2": 37
   },
   "fastest": [
     {
-      "name": "hysteria2-2117887832",
-      "delay_ms": 337,
-      "type": "hy2"
-    },
-    {
-      "name": "hysteria2-2117161835",
-      "delay_ms": 349,
-      "type": "hy2"
-    },
-    {
-      "name": "hysteria2-2124185266",
-      "delay_ms": 375,
-      "type": "hy2"
-    },
-    {
-      "name": "shadowsocks-1827147088",
-      "delay_ms": 390,
+      "name": "shadowsocks-2066778717",
+      "delay_ms": 256,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1827147479",
-      "delay_ms": 390,
+      "name": "shadowsocks-1959023489",
+      "delay_ms": 259,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1827147564",
-      "delay_ms": 390,
+      "name": "node-21",
+      "delay_ms": 273,
+      "type": "vmess"
+    },
+    {
+      "name": "🇨🇦CA-137.184.174.93-0179 | 99.1MB",
+      "delay_ms": 279,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1875023016",
-      "delay_ms": 402,
+      "name": "@VEGAAS_VPN9",
+      "delay_ms": 281,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸US-38.22.17.129-0132 | 91.9MB",
+      "delay_ms": 292,
       "type": "ss"
     },
     {
       "name": "shadowsocks-1827964140",
-      "delay_ms": 408,
+      "delay_ms": 308,
       "type": "ss"
     },
     {
-      "name": "node-2096",
-      "delay_ms": 428,
-      "type": "vmess"
+      "name": "shadowsocks-1870576149",
+      "delay_ms": 309,
+      "type": "ss"
     },
     {
-      "name": "shadowsocks-1959020487",
-      "delay_ms": 437,
+      "name": "Telegram%@VPNConnectd-3",
+      "delay_ms": 314,
+      "type": "ss"
+    },
+    {
+      "name": "@VPsave-52",
+      "delay_ms": 317,
       "type": "ss"
     }
   ]
