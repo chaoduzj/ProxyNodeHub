@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 9031,
-    "LastAnalyzed": "2026-12-09T08:56:05.7857183+00:00",
-    "AnalysisCount": 57,
+    "TotalNodes": 8758,
+    "LastAnalyzed": "2026-12-10T02:05:25.3046207+00:00",
+    "AnalysisCount": 58,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 10,
-    "LastAnalyzed": "2026-12-09T08:56:05.6558766+00:00",
-    "AnalysisCount": 46,
+    "TotalNodes": 18,
+    "LastAnalyzed": "2026-12-10T02:05:24.9867392+00:00",
+    "AnalysisCount": 47,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -266,8 +266,8 @@
       "2025/8/clash.yaml"
     ],
     "TotalNodes": 169,
-    "LastAnalyzed": "2026-12-05T05:32:11.1385045+00:00",
-    "AnalysisCount": 5,
+    "LastAnalyzed": "2026-12-10T02:05:26.5398716+00:00",
+    "AnalysisCount": 6,
     "IsReliable": true
   },
   "nodesfree/nodesfree.github.io": {
@@ -275,8 +275,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-05T05:32:12.7858924+00:00",
-    "AnalysisCount": 4,
+    "LastAnalyzed": "2026-12-10T02:05:26.5926216+00:00",
+    "AnalysisCount": 5,
     "IsReliable": false
   },
   "TG-NAV/nodeshare": {
@@ -284,8 +284,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-06T05:10:53.5345411+00:00",
-    "AnalysisCount": 5,
+    "LastAnalyzed": "2026-12-10T02:05:25.442559+00:00",
+    "AnalysisCount": 6,
     "IsReliable": false
   },
   "nodesradar/nodesradar-tr": {
@@ -351,8 +351,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-07T05:36:18.9402422+00:00",
-    "AnalysisCount": 7,
+    "LastAnalyzed": "2026-12-10T02:05:25.1290223+00:00",
+    "AnalysisCount": 8,
     "IsReliable": false
   },
   "Billow001/free-nodes-sub": {
@@ -431,9 +431,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 5,
-    "LastAnalyzed": "2026-12-09T08:56:06.5177662+00:00",
-    "AnalysisCount": 6,
+    "TotalNodes": 10,
+    "LastAnalyzed": "2026-12-10T02:05:26.1505386+00:00",
+    "AnalysisCount": 7,
     "IsReliable": true
   },
   "bubu629/free-aiptv-global-channels-solana-vpn--nodes-tv-tv6868-v2ray-vless-shadow": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 349,
-    "LastAnalyzed": "2026-12-08T09:17:53.733231+00:00",
-    "AnalysisCount": 12,
+    "TotalNodes": 516,
+    "LastAnalyzed": "2026-12-10T02:05:25.2783425+00:00",
+    "AnalysisCount": 13,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -593,9 +593,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1718,
-    "LastAnalyzed": "2026-12-09T08:56:05.839476+00:00",
-    "AnalysisCount": 15,
+    "TotalNodes": 1709,
+    "LastAnalyzed": "2026-12-10T02:05:26.1915847+00:00",
+    "AnalysisCount": 16,
     "IsReliable": true
   },
   "KillerKingSolo/RealityHop": {
@@ -669,6 +669,21 @@
     ],
     "TotalNodes": 14831,
     "LastAnalyzed": "2026-12-06T14:59:14.3947951+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": true
+  },
+  "twj0/subseek": {
+    "FullName": "twj0/subseek",
+    "Category": 0,
+    "KnownSubPaths": [
+      "data/sub_github.txt",
+      "data/sub_github_base64.txt",
+      "data/github/2025/12/12/sub_github.txt",
+      "data/github/2025/12/19/sub_github.txt",
+      "data/github/2025/12/20/sub_github.txt"
+    ],
+    "TotalNodes": 18859,
+    "LastAnalyzed": "2026-12-10T02:05:26.5882653+00:00",
     "AnalysisCount": 1,
     "IsReliable": true
   }
