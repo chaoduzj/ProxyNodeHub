@@ -1,60 +1,16 @@
 {
-  "generated_at": "2026-12-10T21:44:35.6392731+00:00",
+  "generated_at": "2026-12-11T13:05:12.612254+00:00",
   "repositories": [
-    {
-      "full_name": "mid8568/My-V2Ray-Nodes-Clean",
-      "score": 100,
-      "total_nodes": 711,
-      "links": [
-        {
-          "name": "v2ray-base64.txt",
-          "url": "https://raw.githubusercontent.com/mid8568/My-V2Ray-Nodes-Clean/main/v2ray-base64.txt",
-          "type": "Base64",
-          "node_count": 711
-        }
-      ]
-    },
-    {
-      "full_name": "mid8568/My-V2Ray-Nodes",
-      "score": 100,
-      "total_nodes": 14831,
-      "links": [
-        {
-          "name": "nodes.txt",
-          "url": "https://raw.githubusercontent.com/mid8568/My-V2Ray-Nodes/main/nodes.txt",
-          "type": "Base64",
-          "node_count": 14831
-        },
-        {
-          "name": "clash.yaml",
-          "url": "https://raw.githubusercontent.com/mid8568/My-V2Ray-Nodes/main/clash.yaml",
-          "type": "Clash",
-          "node_count": 30
-        },
-        {
-          "name": "nodes_all.txt",
-          "url": "https://raw.githubusercontent.com/mid8568/My-V2Ray-Nodes/main/nodes_all.txt",
-          "type": "Base64",
-          "node_count": 14831
-        },
-        {
-          "name": "alive_nodes.txt",
-          "url": "https://raw.githubusercontent.com/mid8568/My-V2Ray-Nodes/main/alive_nodes.txt",
-          "type": "Base64",
-          "node_count": 14831
-        }
-      ]
-    },
     {
       "full_name": "Leechuihui/FreeHarbor",
       "score": 91,
-      "total_nodes": 306,
+      "total_nodes": 299,
       "links": [
         {
           "name": "sub/all.txt",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt",
           "type": "Base64",
-          "node_count": 306
+          "node_count": 299
         },
         {
           "name": "sub/best.txt",
@@ -66,107 +22,106 @@
           "name": "sub/vless.txt",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt",
           "type": "Base64",
-          "node_count": 251
+          "node_count": 248
         },
         {
           "name": "sub/vmess.txt",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt",
           "type": "Base64",
-          "node_count": 50
+          "node_count": 47
         }
       ]
     },
     {
-      "full_name": "ninjastrikers/nexus-nodes",
-      "score": 90,
-      "total_nodes": 3000,
+      "full_name": "rtwo2/FastNodes",
+      "score": 83,
+      "total_nodes": 941,
       "links": [
         {
-          "name": "configs/all.txt",
-          "url": "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/all.txt",
+          "name": "sub/top.txt",
+          "url": "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top.txt",
           "type": "Base64",
-          "node_count": 3000
+          "node_count": 315
         },
         {
-          "name": "configs/light.txt",
-          "url": "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/light.txt",
+          "name": "sub/verified.txt",
+          "url": "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/verified.txt",
           "type": "Base64",
-          "node_count": 100
+          "node_count": 472
         },
         {
-          "name": "configs/vless.txt",
-          "url": "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/vless.txt",
+          "name": "sub/top_discovery.txt",
+          "url": "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_discovery.txt",
           "type": "Base64",
-          "node_count": 500
+          "node_count": 899
         },
         {
-          "name": "configs/vmess.txt",
-          "url": "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/vmess.txt",
+          "name": "sub/top_ipv6.txt",
+          "url": "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_ipv6.txt",
           "type": "Base64",
-          "node_count": 500
+          "node_count": 1
         },
         {
-          "name": "configs/trojan.txt",
-          "url": "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/trojan.txt",
+          "name": "sub/top_ipv6_discovery.txt",
+          "url": "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_ipv6_discovery.txt",
           "type": "Base64",
-          "node_count": 500
-        }
-      ]
-    },
-    {
-      "full_name": "gslege/CloudflareIP",
-      "score": 88,
-      "total_nodes": 20,
-      "links": [
-        {
-          "name": "Vless.txt",
-          "url": "https://raw.githubusercontent.com/gslege/CloudflareIP/main/Vless.txt",
-          "type": "Base64",
-          "node_count": 20
+          "node_count": 941
         }
       ]
     },
     {
       "full_name": "Au1rxx/free-vpn-subscriptions",
       "score": 80,
-      "total_nodes": 1715,
+      "total_nodes": 224,
       "links": [
         {
           "name": "output/v2ray-base64.txt",
           "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
           "type": "Base64",
-          "node_count": 1715
+          "node_count": 224
         },
         {
           "name": "output/clash.yaml",
           "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
           "type": "Clash",
-          "node_count": 1715
+          "node_count": 224
         }
       ]
     },
     {
       "full_name": "MustafaBaqer/VestraNet-Nodes",
       "score": 78,
-      "total_nodes": 8906,
+      "total_nodes": 9262,
       "links": [
+        {
+          "name": "protocols/vless.txt",
+          "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vless.txt",
+          "type": "Base64",
+          "node_count": 1422
+        },
         {
           "name": "protocols/vmess.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vmess.txt",
           "type": "Base64",
-          "node_count": 4526
+          "node_count": 4991
         },
         {
           "name": "protocols/trojan.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt",
           "type": "Base64",
-          "node_count": 133
+          "node_count": 160
         },
         {
           "name": "subscriptions/mix-base64.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt",
           "type": "Base64",
-          "node_count": 8906
+          "node_count": 9262
+        },
+        {
+          "name": "subscriptions/mix-normal.txt",
+          "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt",
+          "type": "Base64",
+          "node_count": 9262
         }
       ]
     },
@@ -184,70 +139,80 @@
       ]
     },
     {
-      "full_name": "Billow001/free-nodes-sub",
-      "score": 60,
-      "total_nodes": 322,
+      "full_name": "v2raydog-node/free-nodes",
+      "score": 56,
+      "total_nodes": 33,
       "links": [
         {
-          "name": "mobile_sub.txt",
-          "url": "https://raw.githubusercontent.com/Billow001/free-nodes-sub/main/mobile_sub.txt",
+          "name": "nodes.txt",
+          "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/nodes.txt",
           "type": "Base64",
-          "node_count": 293
+          "node_count": 33
         },
         {
-          "name": "FreeNodes001.yaml",
-          "url": "https://raw.githubusercontent.com/Billow001/free-nodes-sub/main/FreeNodes001.yaml",
+          "name": "v2ray.txt",
+          "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/v2ray.txt",
           "type": "Base64",
-          "node_count": 322
+          "node_count": 33
+        },
+        {
+          "name": "clash.yaml",
+          "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml",
+          "type": "Clash",
+          "node_count": 33
+        },
+        {
+          "name": "shadowrocket.txt",
+          "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/shadowrocket.txt",
+          "type": "Base64",
+          "node_count": 33
         }
       ]
     },
     {
       "full_name": "Pawdroid/Free-servers",
       "score": 28,
-      "total_nodes": 5,
+      "total_nodes": 6,
       "links": [
         {
           "name": "sub",
           "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
           "type": "Base64",
-          "node_count": 5
+          "node_count": 6
         }
       ]
     }
   ],
   "subscriptions": [
-    "https://raw.githubusercontent.com/mid8568/My-V2Ray-Nodes-Clean/main/v2ray-base64.txt",
-    "https://raw.githubusercontent.com/mid8568/My-V2Ray-Nodes/main/nodes.txt",
-    "https://raw.githubusercontent.com/mid8568/My-V2Ray-Nodes/main/clash.yaml",
-    "https://raw.githubusercontent.com/mid8568/My-V2Ray-Nodes/main/nodes_all.txt",
-    "https://raw.githubusercontent.com/mid8568/My-V2Ray-Nodes/main/alive_nodes.txt",
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt",
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt",
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt",
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt",
-    "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/all.txt",
-    "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/light.txt",
-    "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/vless.txt",
-    "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/vmess.txt",
-    "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/trojan.txt",
-    "https://raw.githubusercontent.com/gslege/CloudflareIP/main/Vless.txt",
+    "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top.txt",
+    "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/verified.txt",
+    "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_discovery.txt",
+    "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_ipv6.txt",
+    "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_ipv6_discovery.txt",
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vless.txt",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vmess.txt",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt",
+    "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt",
     "https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt",
-    "https://raw.githubusercontent.com/Billow001/free-nodes-sub/main/mobile_sub.txt",
-    "https://raw.githubusercontent.com/Billow001/free-nodes-sub/main/FreeNodes001.yaml",
+    "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/nodes.txt",
+    "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/v2ray.txt",
+    "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml",
+    "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/shadowrocket.txt",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub"
   ],
   "failed_searches": 0,
   "failed_repositories": 0,
   "failed_downloads": 0,
-  "yaml_skipped": 3,
-  "total_nodes": 66048,
-  "unique_nodes": 14595,
-  "clash_nodes": 6694,
-  "clash_skipped": 7901
+  "yaml_skipped": 2,
+  "total_nodes": 28687,
+  "unique_nodes": 4641,
+  "clash_nodes": 4395,
+  "clash_skipped": 246
 }
