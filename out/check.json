@@ -1,67 +1,67 @@
 {
-  "generated_at": "2026-12-10T21:44:43Z",
+  "generated_at": "2026-12-12T09:02:44Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 6694,
-  "working": 983,
-  "failed": 5711,
+  "total": 3573,
+  "working": 453,
+  "failed": 3120,
   "by_type": {
-    "ss": 589,
-    "vmess": 194,
-    "vless": 84,
-    "trojan": 79,
-    "hy2": 37
+    "vmess": 158,
+    "vless": 45,
+    "trojan": 9,
+    "ss": 203,
+    "hy2": 38
   },
   "fastest": [
     {
-      "name": "shadowsocks-2066778717",
-      "delay_ms": 256,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1959023489",
-      "delay_ms": 259,
-      "type": "ss"
-    },
-    {
-      "name": "node-21",
-      "delay_ms": 273,
+      "name": "🇺🇸-22",
+      "delay_ms": 232,
       "type": "vmess"
     },
     {
-      "name": "🇨🇦CA-137.184.174.93-0179 | 99.1MB",
-      "delay_ms": 279,
+      "name": "shadowsocks-1959047522",
+      "delay_ms": 267,
       "type": "ss"
     },
     {
-      "name": "@VEGAAS_VPN9",
-      "delay_ms": 281,
+      "name": "shadowsocks-1827963904",
+      "delay_ms": 273,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-38.22.17.129-0132 | 91.9MB",
-      "delay_ms": 292,
+      "name": "node-613",
+      "delay_ms": 278,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-1828227588",
+      "delay_ms": 389,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1827964140",
-      "delay_ms": 308,
+      "name": "shadowsocks-2072360305",
+      "delay_ms": 390,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1870576149",
-      "delay_ms": 309,
+      "name": "node-556",
+      "delay_ms": 391,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-1827969041",
+      "delay_ms": 398,
       "type": "ss"
     },
     {
-      "name": "Telegram%@VPNConnectd-3",
-      "delay_ms": 314,
+      "name": "shadowsocks-1827963705",
+      "delay_ms": 403,
       "type": "ss"
     },
     {
-      "name": "@VPsave-52",
-      "delay_ms": 317,
+      "name": "shadowsocks-1959069397",
+      "delay_ms": 413,
       "type": "ss"
     }
   ]
