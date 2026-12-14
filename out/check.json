@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-13T20:43:59Z",
+  "generated_at": "2026-12-14T11:52:46Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4012,
-  "working": 548,
-  "failed": 3464,
+  "total": 3064,
+  "working": 427,
+  "failed": 2637,
   "by_type": {
-    "vmess": 161,
-    "trojan": 13,
-    "vless": 64,
-    "ss": 275,
-    "hy2": 35
+    "hy2": 50,
+    "ss": 213,
+    "trojan": 19,
+    "vless": 58,
+    "vmess": 87
   },
   "fastest": [
     {
-      "name": "🇺🇸US_21|221KB/s|M003-260806 [bd4786bc933b]",
-      "delay_ms": 105,
-      "type": "ss"
+      "name": "🇺🇸-25",
+      "delay_ms": 77,
+      "type": "vmess"
     },
     {
-      "name": "🇺🇸US_12|229KB/s|B007-260618 [ef5dab9eb43c]",
-      "delay_ms": 123,
-      "type": "ss"
+      "name": "🇺🇸-23",
+      "delay_ms": 95,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-1827962976",
-      "delay_ms": 126,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1870576345",
-      "delay_ms": 126,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸US_12|106KB/s|A001-260618 [7fd41dc0bb82]",
-      "delay_ms": 134,
-      "type": "ss"
+      "name": "🇺🇸-22",
+      "delay_ms": 96,
+      "type": "vmess"
     },
     {
       "name": "shadowsocks-1827146375",
-      "delay_ms": 140,
+      "delay_ms": 114,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_3|1.1MB/s|M003-260806 [8c20507017c2]",
-      "delay_ms": 219,
+      "name": "shadowsocks-1959047522",
+      "delay_ms": 118,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959020483",
-      "delay_ms": 221,
-      "type": "ss"
+      "name": "🇺🇸-27",
+      "delay_ms": 122,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-1959069405",
-      "delay_ms": 224,
-      "type": "ss"
+      "name": "🇺🇸-28",
+      "delay_ms": 122,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-1828227588",
-      "delay_ms": 225,
-      "type": "ss"
+      "name": "🇺🇸-24",
+      "delay_ms": 124,
+      "type": "vmess"
+    },
+    {
+      "name": "node-106",
+      "delay_ms": 132,
+      "type": "vmess"
+    },
+    {
+      "name": "@V2rayNPVTConfig-17",
+      "delay_ms": 136,
+      "type": "vmess"
     }
   ]
 }
