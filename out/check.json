@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-16T16:34:37Z",
+  "generated_at": "2026-12-16T23:41:42Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 5469,
-  "working": 1059,
-  "failed": 4410,
+  "total": 3207,
+  "working": 440,
+  "failed": 2767,
   "by_type": {
-    "ss": 671,
-    "trojan": 88,
-    "vmess": 238,
-    "vless": 44,
-    "hy2": 17,
-    "tuic": 1
+    "hy2": 22,
+    "ss": 156,
+    "trojan": 17,
+    "vless": 40,
+    "vmess": 203,
+    "ssr": 2
   },
   "fastest": [
     {
-      "name": "Channel id: @ShadowProxy66 ًں‡؛ًں‡¸",
-      "delay_ms": 252,
+      "name": "shadowsocks-2171906717",
+      "delay_ms": 184,
       "type": "ss"
     },
     {
-      "name": "CA 🇨🇦 | @Raydikalx | 810F88",
-      "delay_ms": 256,
+      "name": "shadowsocks-1957196928",
+      "delay_ms": 187,
       "type": "ss"
     },
     {
-      "name": "🇺🇸 美国 09",
-      "delay_ms": 277,
+      "name": "shadowsocks-2172650366",
+      "delay_ms": 191,
       "type": "ss"
     },
     {
-      "name": "Channel id: @ConfigV2RayNG ًں‡؛ًں‡¸-2",
-      "delay_ms": 294,
+      "name": "shadowsocks-2172055609",
+      "delay_ms": 196,
       "type": "ss"
     },
     {
-      "name": "🇺🇸 美国 08",
-      "delay_ms": 431,
+      "name": "node-84",
+      "delay_ms": 199,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-2169787311",
+      "delay_ms": 202,
       "type": "ss"
     },
     {
-      "name": "🇺🇸 美国 13",
-      "delay_ms": 474,
+      "name": "hysteria2-2169103704",
+      "delay_ms": 205,
+      "type": "hy2"
+    },
+    {
+      "name": "shadowsocks-2172650393",
+      "delay_ms": 208,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959023489",
-      "delay_ms": 496,
-      "type": "ss"
+      "name": "node-115",
+      "delay_ms": 210,
+      "type": "vmess"
     },
     {
-      "name": "🇺🇸 美国 34",
-      "delay_ms": 505,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸 美国 25",
-      "delay_ms": 507,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸 美国 02",
-      "delay_ms": 508,
+      "name": "shadowsocks-2172055636",
+      "delay_ms": 210,
       "type": "ss"
     }
   ]
