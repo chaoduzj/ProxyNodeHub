@@ -1,68 +1,69 @@
 {
-  "generated_at": "2026-12-15T09:17:43Z",
+  "generated_at": "2026-12-16T05:28:14Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3289,
-  "working": 380,
-  "failed": 2909,
+  "total": 3194,
+  "working": 464,
+  "failed": 2730,
   "by_type": {
-    "vmess": 140,
-    "trojan": 21,
-    "vless": 51,
-    "hy2": 38,
-    "ss": 130
+    "hy2": 32,
+    "ss": 162,
+    "trojan": 20,
+    "vmess": 213,
+    "vless": 35,
+    "ssr": 2
   },
   "fastest": [
     {
-      "name": "🇺🇸187993",
-      "delay_ms": 141,
+      "name": "🇨🇦-7",
+      "delay_ms": 97,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2049963430",
-      "delay_ms": 209,
+      "name": "🇺🇸 SSR",
+      "delay_ms": 101,
+      "type": "ssr"
+    },
+    {
+      "name": "🇨🇦-6",
+      "delay_ms": 104,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-1959049526",
+      "delay_ms": 111,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1827963043",
-      "delay_ms": 243,
+      "name": "shadowsocks-1959021485",
+      "delay_ms": 125,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959069397",
-      "delay_ms": 256,
+      "name": "shadowsocks-1827146529",
+      "delay_ms": 155,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1870576149",
-      "delay_ms": 259,
+      "name": "shadowsocks-1959022485",
+      "delay_ms": 155,
       "type": "ss"
     },
     {
-      "name": "hysteria2-2169040484",
-      "delay_ms": 262,
+      "name": "shadowsocks-1959023479",
+      "delay_ms": 171,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸-34",
+      "delay_ms": 172,
+      "type": "vmess"
+    },
+    {
+      "name": "hysteria2-2163650209",
+      "delay_ms": 194,
       "type": "hy2"
-    },
-    {
-      "name": "shadowsocks-1827962976",
-      "delay_ms": 264,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1953255566",
-      "delay_ms": 266,
-      "type": "ss"
-    },
-    {
-      "name": "VMESS-230ms-055",
-      "delay_ms": 275,
-      "type": "vmess"
-    },
-    {
-      "name": "node-542",
-      "delay_ms": 277,
-      "type": "vmess"
     }
   ]
 }
