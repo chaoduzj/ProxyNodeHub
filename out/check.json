@@ -1,69 +1,68 @@
 {
-  "generated_at": "2026-12-19T11:20:00Z",
+  "generated_at": "2026-12-19T16:22:22Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3290,
-  "working": 791,
-  "failed": 2499,
+  "total": 10469,
+  "working": 2306,
+  "failed": 8163,
   "by_type": {
-    "vmess": 306,
-    "ss": 403,
-    "hy2": 24,
-    "trojan": 17,
-    "vless": 36,
-    "tuic": 3,
-    "ssr": 2
+    "ss": 1654,
+    "vmess": 475,
+    "vless": 84,
+    "trojan": 75,
+    "tuic": 5,
+    "hy2": 13
   },
   "fastest": [
     {
-      "name": "hysteria2-2181555255",
-      "delay_ms": 166,
-      "type": "hy2"
-    },
-    {
-      "name": "shadowsocks-2179487678",
-      "delay_ms": 210,
+      "name": "shadowsocks-2179486766",
+      "delay_ms": 525,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909876",
-      "delay_ms": 220,
+      "name": "🇺🇸 美国 55",
+      "delay_ms": 525,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959023489",
-      "delay_ms": 232,
+      "name": "🇺🇸US-23.154.136.130-0296",
+      "delay_ms": 525,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909756",
-      "delay_ms": 234,
+      "name": "🇺🇸US-172.111.38.72-0286",
+      "delay_ms": 542,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1870576345",
-      "delay_ms": 239,
+      "name": "node-6976",
+      "delay_ms": 572,
+      "type": "vmess"
+    },
+    {
+      "name": "🇺🇸US-152.233.17.88-0155",
+      "delay_ms": 572,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1827962976",
-      "delay_ms": 240,
+      "name": "🇺🇸US-138.197.89.234-0234",
+      "delay_ms": 589,
       "type": "ss"
     },
     {
-      "name": "🇺🇸 SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080",
-      "delay_ms": 241,
-      "type": "ssr"
-    },
-    {
-      "name": "shadowsocks-2174909842",
-      "delay_ms": 259,
+      "name": "🇺🇸 美国 12",
+      "delay_ms": 590,
       "type": "ss"
     },
     {
-      "name": "@VIPV2rayNGNP4",
-      "delay_ms": 275,
+      "name": "🇺🇸US-152.233.17.98-0154",
+      "delay_ms": 594,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸US-193.151.163.18-0143",
+      "delay_ms": 595,
       "type": "ss"
     }
   ]
