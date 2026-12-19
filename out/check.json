@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-18T21:29:48Z",
+  "generated_at": "2026-12-19T03:26:16Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4750,
-  "working": 1091,
-  "failed": 3659,
+  "total": 3585,
+  "working": 827,
+  "failed": 2758,
   "by_type": {
-    "ss": 673,
-    "vmess": 365,
-    "vless": 26,
-    "trojan": 12,
-    "hy2": 13,
-    "tuic": 1,
-    "ssr": 1
+    "vmess": 311,
+    "vless": 40,
+    "trojan": 17,
+    "ss": 441,
+    "hy2": 16,
+    "ssr": 1,
+    "tuic": 1
   },
   "fastest": [
     {
-      "name": "shadowsocks-2179486749",
-      "delay_ms": 199,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2174909760",
-      "delay_ms": 204,
-      "type": "ss"
-    },
-    {
       "name": "shadowsocks-2178548167",
-      "delay_ms": 204,
+      "delay_ms": 139,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2170321884",
-      "delay_ms": 216,
+      "name": "shadowsocks-2178649032",
+      "delay_ms": 139,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178649302",
-      "delay_ms": 217,
+      "name": "shadowsocks-2174909769",
+      "delay_ms": 140,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178649054",
-      "delay_ms": 249,
+      "name": "shadowsocks-2175252728",
+      "delay_ms": 148,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2179486725",
-      "delay_ms": 258,
+      "name": "node-647",
+      "delay_ms": 152,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-2175252768",
+      "delay_ms": 161,
       "type": "ss"
     },
     {
-      "name": "🇺🇸 SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080",
-      "delay_ms": 263,
-      "type": "ssr"
-    },
-    {
-      "name": "UN - UN859 - udptoos.com",
-      "delay_ms": 265,
+      "name": "shadowsocks-2175252822",
+      "delay_ms": 163,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1827963705",
-      "delay_ms": 268,
+      "name": "node-961",
+      "delay_ms": 168,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-2178648830",
+      "delay_ms": 176,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2182187940",
+      "delay_ms": 177,
       "type": "ss"
     }
   ]
