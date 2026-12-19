@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-19T03:26:16Z",
+  "generated_at": "2026-12-19T11:20:00Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3585,
-  "working": 827,
-  "failed": 2758,
+  "total": 3290,
+  "working": 791,
+  "failed": 2499,
   "by_type": {
-    "vmess": 311,
-    "vless": 40,
+    "vmess": 306,
+    "ss": 403,
+    "hy2": 24,
     "trojan": 17,
-    "ss": 441,
-    "hy2": 16,
-    "ssr": 1,
-    "tuic": 1
+    "vless": 36,
+    "tuic": 3,
+    "ssr": 2
   },
   "fastest": [
     {
-      "name": "shadowsocks-2178548167",
-      "delay_ms": 139,
+      "name": "hysteria2-2181555255",
+      "delay_ms": 166,
+      "type": "hy2"
+    },
+    {
+      "name": "shadowsocks-2179487678",
+      "delay_ms": 210,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178649032",
-      "delay_ms": 139,
+      "name": "shadowsocks-2174909876",
+      "delay_ms": 220,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909769",
-      "delay_ms": 140,
+      "name": "shadowsocks-1959023489",
+      "delay_ms": 232,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252728",
-      "delay_ms": 148,
+      "name": "shadowsocks-2174909756",
+      "delay_ms": 234,
       "type": "ss"
     },
     {
-      "name": "node-647",
-      "delay_ms": 152,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-2175252768",
-      "delay_ms": 161,
+      "name": "shadowsocks-1870576345",
+      "delay_ms": 239,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252822",
-      "delay_ms": 163,
+      "name": "shadowsocks-1827962976",
+      "delay_ms": 240,
       "type": "ss"
     },
     {
-      "name": "node-961",
-      "delay_ms": 168,
-      "type": "vmess"
+      "name": "🇺🇸 SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080",
+      "delay_ms": 241,
+      "type": "ssr"
     },
     {
-      "name": "shadowsocks-2178648830",
-      "delay_ms": 176,
+      "name": "shadowsocks-2174909842",
+      "delay_ms": 259,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2182187940",
-      "delay_ms": 177,
+      "name": "@VIPV2rayNGNP4",
+      "delay_ms": 275,
       "type": "ss"
     }
   ]
