@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-21T13:57:02Z",
+  "generated_at": "2026-12-21T23:57:53Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3440,
-  "working": 799,
-  "failed": 2641,
+  "total": 3894,
+  "working": 1220,
+  "failed": 2674,
   "by_type": {
-    "vmess": 392,
-    "trojan": 14,
-    "ss": 343,
-    "hy2": 24,
-    "vless": 23,
-    "tuic": 3
+    "ss": 649,
+    "vmess": 496,
+    "vless": 41,
+    "trojan": 11,
+    "hy2": 19,
+    "tuic": 4
   },
   "fastest": [
     {
-      "name": "shadowsocks-2175252728",
-      "delay_ms": 169,
+      "name": "UN - UN349 - udptoos.com",
+      "delay_ms": 147,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252822",
-      "delay_ms": 170,
+      "name": "UN - UN290 - udptoos.com",
+      "delay_ms": 184,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2184104631",
-      "delay_ms": 173,
+      "name": "UN - UN303 - udptoos.com",
+      "delay_ms": 191,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2197566193",
-      "delay_ms": 174,
+      "name": "UN - UN482 - udptoos.com",
+      "delay_ms": 196,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909754",
-      "delay_ms": 175,
+      "name": "shadowsocks-2205942974",
+      "delay_ms": 199,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252706",
-      "delay_ms": 175,
+      "name": "UN - UN357 - udptoos.com",
+      "delay_ms": 201,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909803",
-      "delay_ms": 176,
+      "name": "shadowsocks-2178649240",
+      "delay_ms": 203,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252740",
-      "delay_ms": 176,
+      "name": "shadowsocks-2181825010",
+      "delay_ms": 204,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2179486753",
-      "delay_ms": 192,
+      "name": "shadowsocks-2181825025",
+      "delay_ms": 206,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175334237",
-      "delay_ms": 194,
+      "name": "UN - UN624 - udptoos.com",
+      "delay_ms": 208,
       "type": "ss"
     }
   ]
