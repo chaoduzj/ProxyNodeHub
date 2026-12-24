@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-24T13:02:34Z",
+  "generated_at": "2026-12-24T22:25:11Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3281,
-  "working": 669,
-  "failed": 2612,
+  "total": 4072,
+  "working": 1170,
+  "failed": 2902,
   "by_type": {
-    "vmess": 347,
-    "trojan": 8,
-    "hy2": 12,
-    "ss": 286,
-    "vless": 13,
-    "ssr": 3
+    "ss": 654,
+    "vmess": 443,
+    "trojan": 15,
+    "vless": 35,
+    "hy2": 19,
+    "tuic": 4
   },
   "fastest": [
     {
-      "name": "shadowsocks-2208015665",
-      "delay_ms": 165,
+      "name": "shadowsocks-2193744070",
+      "delay_ms": 153,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2214739283",
-      "delay_ms": 166,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2208015650",
-      "delay_ms": 192,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2175252740",
-      "delay_ms": 209,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2186688426",
-      "delay_ms": 211,
+      "name": "shadowsocks-2174909769",
+      "delay_ms": 154,
       "type": "ss"
     },
     {
       "name": "shadowsocks-2185170296",
-      "delay_ms": 220,
+      "delay_ms": 154,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178648860",
-      "delay_ms": 225,
+      "name": "shadowsocks-2178648830",
+      "delay_ms": 155,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178649243",
-      "delay_ms": 225,
+      "name": "shadowsocks-2213886459",
+      "delay_ms": 155,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178649331",
-      "delay_ms": 225,
+      "name": "shadowsocks-2214739283",
+      "delay_ms": 164,
       "type": "ss"
     },
     {
       "name": "shadowsocks-2208015660",
-      "delay_ms": 230,
+      "delay_ms": 166,
+      "type": "ss"
+    },
+    {
+      "name": "UN - UN242 - udptoos.com",
+      "delay_ms": 180,
+      "type": "ss"
+    },
+    {
+      "name": "UN - UN384 - udptoos.com",
+      "delay_ms": 181,
+      "type": "ss"
+    },
+    {
+      "name": "UN - UN348 - udptoos.com",
+      "delay_ms": 183,
       "type": "ss"
     }
   ]
