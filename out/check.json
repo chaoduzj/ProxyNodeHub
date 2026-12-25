@@ -1,68 +1,69 @@
 {
-  "generated_at": "2026-12-25T12:55:09Z",
+  "generated_at": "2026-12-25T22:22:22Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4602,
-  "working": 1378,
-  "failed": 3224,
+  "total": 4964,
+  "working": 1678,
+  "failed": 3286,
   "by_type": {
-    "vmess": 663,
-    "trojan": 8,
-    "hy2": 25,
-    "ss": 651,
-    "vless": 30,
-    "tuic": 1
+    "ss": 667,
+    "vmess": 925,
+    "vless": 54,
+    "trojan": 11,
+    "hy2": 15,
+    "tuic": 5,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "تو",
-      "delay_ms": 180,
+      "name": ">>@freeland8::US-3",
+      "delay_ms": 175,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909771",
-      "delay_ms": 203,
+      "name": "اگه میخوای قطع نشی جوین شو : @farsiproxy-3",
+      "delay_ms": 181,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-198.98.53.130-0256",
-      "delay_ms": 203,
+      "name": "✅@vmessprotocol",
+      "delay_ms": 181,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178649301",
-      "delay_ms": 206,
+      "name": "✅@vmessprotocol-5",
+      "delay_ms": 181,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178648823",
-      "delay_ms": 209,
+      "name": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@-2",
+      "delay_ms": 183,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2179486681",
-      "delay_ms": 210,
+      "name": "✅@vmessprotocol-2",
+      "delay_ms": 183,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909752",
-      "delay_ms": 215,
+      "name": "🌟 @MTproxy22_v2ray-2",
+      "delay_ms": 186,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178649326",
-      "delay_ms": 216,
+      "name": "UN - UN292 - udptoos.com",
+      "delay_ms": 230,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2219168274",
-      "delay_ms": 216,
-      "type": "ss"
+      "name": "US-VMESS-123ms-061",
+      "delay_ms": 240,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-2181825012",
-      "delay_ms": 218,
+      "name": "79.4 - IP clean 80% - 21.3mb/s",
+      "delay_ms": 242,
       "type": "ss"
     }
   ]

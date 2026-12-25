@@ -1,122 +1,174 @@
 {
-  "generated_at": "2026-12-25T12:55:02.6031665+00:00",
+  "generated_at": "2026-12-25T22:22:15.5394959+00:00",
   "repositories": [
     {
+      "full_name": "rostamimohammadamin8-dot/v2ray-new-version",
+      "score": 100,
+      "total_nodes": 319,
+      "links": [
+        {
+          "name": "sub.txt",
+          "url": "https://raw.githubusercontent.com/rostamimohammadamin8-dot/v2ray-new-version/main/sub.txt",
+          "type": "Base64",
+          "node_count": 319
+        }
+      ]
+    },
+    {
+      "full_name": "DTQHYW/Automatic_cawling_mibei_Nodes",
+      "score": 92,
+      "total_nodes": 513,
+      "links": [
+        {
+          "name": "subscriptions/base64.txt",
+          "url": "https://raw.githubusercontent.com/DTQHYW/Automatic_cawling_mibei_Nodes/main/subscriptions/base64.txt",
+          "type": "Base64",
+          "node_count": 513
+        },
+        {
+          "name": "subscriptions/clash.yaml",
+          "url": "https://raw.githubusercontent.com/DTQHYW/Automatic_cawling_mibei_Nodes/main/subscriptions/clash.yaml",
+          "type": "Clash",
+          "node_count": 513
+        }
+      ]
+    },
+    {
+      "full_name": "Abol-Ghasem/v2ray-sub",
+      "score": 90,
+      "total_nodes": 100,
+      "links": [
+        {
+          "name": "top100_sub.txt",
+          "url": "https://raw.githubusercontent.com/Abol-Ghasem/v2ray-sub/main/top100_sub.txt",
+          "type": "Base64",
+          "node_count": 100
+        }
+      ]
+    },
+    {
       "full_name": "Leechuihui/FreeHarbor",
-      "score": 86,
-      "total_nodes": 32,
+      "score": 90,
+      "total_nodes": 963,
       "links": [
         {
           "name": "sub/all.txt",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt",
           "type": "Base64",
-          "node_count": 32
+          "node_count": 963
         },
         {
           "name": "sub/best.txt",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt",
           "type": "Base64",
-          "node_count": 32
+          "node_count": 40
         },
         {
           "name": "sub/vless.txt",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt",
           "type": "Base64",
-          "node_count": 15
+          "node_count": 480
         },
         {
           "name": "sub/vmess.txt",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt",
           "type": "Base64",
-          "node_count": 16
+          "node_count": 477
         }
       ]
     },
     {
-      "full_name": "bushilian/bushilian",
-      "score": 80,
-      "total_nodes": 6,
+      "full_name": "zhuhaiuk/free-nodes",
+      "score": 81,
+      "total_nodes": 5,
       "links": [
         {
-          "name": "sub",
-          "url": "https://raw.githubusercontent.com/bushilian/bushilian/main/sub",
+          "name": "nodes.txt",
+          "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
           "type": "Base64",
-          "node_count": 6
+          "node_count": 5
         }
       ]
     },
     {
       "full_name": "Au1rxx/free-vpn-subscriptions",
       "score": 80,
-      "total_nodes": 1994,
+      "total_nodes": 1990,
       "links": [
         {
           "name": "output/v2ray-base64.txt",
           "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
           "type": "Base64",
-          "node_count": 1994
+          "node_count": 1990
         },
         {
           "name": "output/clash.yaml",
           "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
           "type": "Clash",
-          "node_count": 1994
+          "node_count": 1990
+        }
+      ]
+    },
+    {
+      "full_name": "bushilian/bushilian",
+      "score": 80,
+      "total_nodes": 4,
+      "links": [
+        {
+          "name": "sub",
+          "url": "https://raw.githubusercontent.com/bushilian/bushilian/main/sub",
+          "type": "Base64",
+          "node_count": 4
         }
       ]
     },
     {
       "full_name": "MustafaBaqer/VestraNet-Nodes",
       "score": 78,
-      "total_nodes": 8596,
+      "total_nodes": 8760,
       "links": [
         {
           "name": "protocols/vless.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vless.txt",
           "type": "Base64",
-          "node_count": 1107
+          "node_count": 1234
         },
         {
           "name": "protocols/vmess.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vmess.txt",
           "type": "Base64",
-          "node_count": 4331
+          "node_count": 4342
         },
         {
           "name": "protocols/trojan.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt",
           "type": "Base64",
-          "node_count": 72
+          "node_count": 108
         },
         {
           "name": "subscriptions/mix-base64.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt",
           "type": "Base64",
-          "node_count": 8596
+          "node_count": 8760
         },
         {
           "name": "subscriptions/mix-normal.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt",
           "type": "Base64",
-          "node_count": 8596
+          "node_count": 8760
         }
       ]
     },
     {
-      "full_name": "Billow001/free-nodes-sub",
-      "score": 72,
-      "total_nodes": 1544,
+      "full_name": "Andrejewild/bypass-whitelist-vpn",
+      "score": 73,
+      "total_nodes": 20,
       "links": [
         {
-          "name": "mobile_sub.txt",
-          "url": "https://raw.githubusercontent.com/Billow001/free-nodes-sub/main/mobile_sub.txt",
+          "name": "sub.txt",
+          "url": "https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt",
           "type": "Base64",
-          "node_count": 1496
-        },
-        {
-          "name": "FreeNodes001.yaml",
-          "url": "https://raw.githubusercontent.com/Billow001/free-nodes-sub/main/FreeNodes001.yaml",
-          "type": "Base64",
-          "node_count": 1544
+          "node_count": 20
         }
       ]
     },
@@ -135,28 +187,32 @@
     }
   ],
   "subscriptions": [
+    "https://raw.githubusercontent.com/rostamimohammadamin8-dot/v2ray-new-version/main/sub.txt",
+    "https://raw.githubusercontent.com/DTQHYW/Automatic_cawling_mibei_Nodes/main/subscriptions/base64.txt",
+    "https://raw.githubusercontent.com/DTQHYW/Automatic_cawling_mibei_Nodes/main/subscriptions/clash.yaml",
+    "https://raw.githubusercontent.com/Abol-Ghasem/v2ray-sub/main/top100_sub.txt",
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt",
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt",
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt",
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt",
-    "https://raw.githubusercontent.com/bushilian/bushilian/main/sub",
+    "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "https://raw.githubusercontent.com/bushilian/bushilian/main/sub",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vless.txt",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vmess.txt",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt",
-    "https://raw.githubusercontent.com/Billow001/free-nodes-sub/main/mobile_sub.txt",
-    "https://raw.githubusercontent.com/Billow001/free-nodes-sub/main/FreeNodes001.yaml",
+    "https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub"
   ],
   "failed_searches": 0,
   "failed_repositories": 0,
   "failed_downloads": 0,
   "yaml_skipped": 2,
-  "total_nodes": 26303,
-  "unique_nodes": 4693,
-  "clash_nodes": 4602,
-  "clash_skipped": 91
+  "total_nodes": 28125,
+  "unique_nodes": 5097,
+  "clash_nodes": 4964,
+  "clash_skipped": 133
 }
