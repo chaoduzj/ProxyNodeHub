@@ -1,7 +1,3 @@
-https://raw.githubusercontent.com/Vanic24/VPN/main/MIX
-https://raw.githubusercontent.com/Vanic24/VPN/main/Sub3
-https://raw.githubusercontent.com/Vanic24/VPN/main/8EB
-https://raw.githubusercontent.com/Vanic24/VPN/main/9PB
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt
@@ -14,4 +10,6 @@ https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vm
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt
+https://raw.githubusercontent.com/Billow001/free-nodes-sub/main/mobile_sub.txt
+https://raw.githubusercontent.com/Billow001/free-nodes-sub/main/FreeNodes001.yaml
 https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub

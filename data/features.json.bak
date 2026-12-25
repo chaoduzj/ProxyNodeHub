@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8537,
-    "LastAnalyzed": "2026-12-25T04:05:38.8586908+00:00",
-    "AnalysisCount": 96,
+    "TotalNodes": 8596,
+    "LastAnalyzed": "2026-12-25T12:55:00.5478011+00:00",
+    "AnalysisCount": 97,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 12,
-    "LastAnalyzed": "2026-12-25T04:05:38.7117351+00:00",
-    "AnalysisCount": 85,
+    "TotalNodes": 10,
+    "LastAnalyzed": "2026-12-25T12:55:01.0997368+00:00",
+    "AnalysisCount": 86,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -121,8 +121,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-24T13:02:26.128172+00:00",
-    "AnalysisCount": 8,
+    "LastAnalyzed": "2026-12-25T12:55:01.2744434+00:00",
+    "AnalysisCount": 9,
     "IsReliable": false
   },
   "lerjtl/Testfree": {
@@ -362,9 +362,9 @@
       "mobile_sub.txt",
       "FreeNodes001.yaml"
     ],
-    "TotalNodes": 322,
-    "LastAnalyzed": "2026-12-10T21:44:31.1062884+00:00",
-    "AnalysisCount": 3,
+    "TotalNodes": 1544,
+    "LastAnalyzed": "2026-12-25T12:55:00.5568933+00:00",
+    "AnalysisCount": 4,
     "IsReliable": true
   },
   "jichangtuijian-vpn/JiChangTuiJian": {
@@ -432,8 +432,8 @@
       "sub"
     ],
     "TotalNodes": 6,
-    "LastAnalyzed": "2026-12-25T04:05:39.1393229+00:00",
-    "AnalysisCount": 37,
+    "LastAnalyzed": "2026-12-25T12:55:00.3915383+00:00",
+    "AnalysisCount": 38,
     "IsReliable": true
   },
   "bubu629/free-aiptv-global-channels-solana-vpn--nodes-tv-tv6868-v2ray-vless-shadow": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 36,
-    "LastAnalyzed": "2026-12-25T04:05:40.1686645+00:00",
-    "AnalysisCount": 46,
+    "TotalNodes": 32,
+    "LastAnalyzed": "2026-12-25T12:55:00.8685583+00:00",
+    "AnalysisCount": 47,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -551,8 +551,8 @@
       "sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-25T04:05:38.747075+00:00",
-    "AnalysisCount": 54,
+    "LastAnalyzed": "2026-12-25T12:55:00.3753701+00:00",
+    "AnalysisCount": 55,
     "IsReliable": false
   },
   "zs350235495-ui/tuijian": {
@@ -593,9 +593,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1992,
-    "LastAnalyzed": "2026-12-25T04:05:40.7065717+00:00",
-    "AnalysisCount": 54,
+    "TotalNodes": 1994,
+    "LastAnalyzed": "2026-12-25T12:55:01.3292778+00:00",
+    "AnalysisCount": 55,
     "IsReliable": true
   },
   "KillerKingSolo/RealityHop": {
@@ -782,5 +782,23 @@
     "LastAnalyzed": "2026-12-24T22:25:00.6112367+00:00",
     "AnalysisCount": 1,
     "IsReliable": true
+  },
+  "freevpnssr/freevpnssr.github.io": {
+    "FullName": "freevpnssr/freevpnssr.github.io",
+    "Category": 0,
+    "KnownSubPaths": [],
+    "TotalNodes": 0,
+    "LastAnalyzed": "2026-12-25T04:05:39.8619334+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": false
+  },
+  "s2vzbh5s2t-crypto/hakimi": {
+    "FullName": "s2vzbh5s2t-crypto/hakimi",
+    "Category": 0,
+    "KnownSubPaths": [],
+    "TotalNodes": 0,
+    "LastAnalyzed": "2026-12-25T12:55:01.1243414+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": false
   }
 }
