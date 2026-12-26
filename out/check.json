@@ -1,69 +1,68 @@
 {
-  "generated_at": "2026-12-25T22:22:22Z",
+  "generated_at": "2026-12-26T04:02:54Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4964,
-  "working": 1678,
-  "failed": 3286,
+  "total": 4803,
+  "working": 1600,
+  "failed": 3203,
   "by_type": {
-    "ss": 667,
-    "vmess": 925,
-    "vless": 54,
-    "trojan": 11,
-    "hy2": 15,
-    "tuic": 5,
-    "ssr": 1
+    "vmess": 1033,
+    "vless": 44,
+    "trojan": 17,
+    "ss": 486,
+    "hy2": 19,
+    "tuic": 1
   },
   "fastest": [
     {
-      "name": ">>@freeland8::US-3",
-      "delay_ms": 175,
+      "name": "filembad-94",
+      "delay_ms": 195,
       "type": "ss"
     },
     {
-      "name": "اگه میخوای قطع نشی جوین شو : @farsiproxy-3",
-      "delay_ms": 181,
+      "name": "filembad-90",
+      "delay_ms": 197,
       "type": "ss"
     },
     {
-      "name": "✅@vmessprotocol",
-      "delay_ms": 181,
+      "name": "filembad-93",
+      "delay_ms": 198,
       "type": "ss"
     },
     {
-      "name": "✅@vmessprotocol-5",
-      "delay_ms": 181,
-      "type": "ss"
-    },
-    {
-      "name": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@-2",
-      "delay_ms": 183,
-      "type": "ss"
-    },
-    {
-      "name": "✅@vmessprotocol-2",
-      "delay_ms": 183,
-      "type": "ss"
-    },
-    {
-      "name": "🌟 @MTproxy22_v2ray-2",
-      "delay_ms": 186,
-      "type": "ss"
-    },
-    {
-      "name": "UN - UN292 - udptoos.com",
-      "delay_ms": 230,
-      "type": "ss"
-    },
-    {
-      "name": "US-VMESS-123ms-061",
-      "delay_ms": 240,
+      "name": "node-8",
+      "delay_ms": 202,
       "type": "vmess"
     },
     {
-      "name": "79.4 - IP clean 80% - 21.3mb/s",
-      "delay_ms": 242,
+      "name": "filembad-128",
+      "delay_ms": 204,
+      "type": "ss"
+    },
+    {
+      "name": "76.8 - IP clean 0% - 13.5mb/s",
+      "delay_ms": 224,
+      "type": "ss"
+    },
+    {
+      "name": "filembad-127",
+      "delay_ms": 243,
+      "type": "ss"
+    },
+    {
+      "name": "filembad-91",
+      "delay_ms": 248,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2175252794",
+      "delay_ms": 249,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2217467828",
+      "delay_ms": 254,
       "type": "ss"
     }
   ]
