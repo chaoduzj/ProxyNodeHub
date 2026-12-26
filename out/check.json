@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-26T04:02:54Z",
+  "generated_at": "2026-12-26T12:14:56Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4803,
-  "working": 1600,
-  "failed": 3203,
+  "total": 3324,
+  "working": 818,
+  "failed": 2506,
   "by_type": {
-    "vmess": 1033,
-    "vless": 44,
-    "trojan": 17,
-    "ss": 486,
+    "vmess": 416,
+    "trojan": 8,
+    "ss": 342,
     "hy2": 19,
-    "tuic": 1
+    "vless": 29,
+    "tuic": 4
   },
   "fastest": [
     {
-      "name": "filembad-94",
-      "delay_ms": 195,
+      "name": "shadowsocks-2179486659",
+      "delay_ms": 208,
       "type": "ss"
     },
     {
-      "name": "filembad-90",
-      "delay_ms": 197,
+      "name": "shadowsocks-2178648882",
+      "delay_ms": 214,
       "type": "ss"
     },
     {
-      "name": "filembad-93",
-      "delay_ms": 198,
+      "name": "shadowsocks-2175252715",
+      "delay_ms": 219,
       "type": "ss"
     },
     {
-      "name": "node-8",
-      "delay_ms": 202,
+      "name": "shadowsocks-2179487673",
+      "delay_ms": 221,
+      "type": "ss"
+    },
+    {
+      "name": "🇨🇦-2",
+      "delay_ms": 255,
       "type": "vmess"
     },
     {
-      "name": "filembad-128",
-      "delay_ms": 204,
+      "name": "⚡-15",
+      "delay_ms": 293,
       "type": "ss"
     },
     {
-      "name": "76.8 - IP clean 0% - 13.5mb/s",
-      "delay_ms": 224,
+      "name": "🇺🇸US-23.175.145.21-0580",
+      "delay_ms": 294,
       "type": "ss"
     },
     {
-      "name": "filembad-127",
-      "delay_ms": 243,
+      "name": "@FXxNET⚡️-5",
+      "delay_ms": 328,
       "type": "ss"
     },
     {
-      "name": "filembad-91",
-      "delay_ms": 248,
+      "name": "shadowsocks-2178649328",
+      "delay_ms": 372,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252794",
-      "delay_ms": 249,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2217467828",
-      "delay_ms": 254,
+      "name": "shadowsocks-2174909781",
+      "delay_ms": 373,
       "type": "ss"
     }
   ]
