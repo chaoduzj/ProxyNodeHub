@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8606,
-    "LastAnalyzed": "2026-12-26T12:14:46.4580714+00:00",
-    "AnalysisCount": 100,
+    "TotalNodes": 8540,
+    "LastAnalyzed": "2026-12-26T21:16:51.9663884+00:00",
+    "AnalysisCount": 101,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -63,8 +63,8 @@
       "sub"
     ],
     "TotalNodes": 18,
-    "LastAnalyzed": "2026-12-26T12:14:46.4621567+00:00",
-    "AnalysisCount": 89,
+    "LastAnalyzed": "2026-12-26T21:16:52.1939645+00:00",
+    "AnalysisCount": 90,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -83,8 +83,8 @@
       "nodes.txt"
     ],
     "TotalNodes": 5,
-    "LastAnalyzed": "2026-12-25T22:22:14.5575739+00:00",
-    "AnalysisCount": 16,
+    "LastAnalyzed": "2026-12-26T21:16:52.5440149+00:00",
+    "AnalysisCount": 17,
     "IsReliable": true
   },
   "Andrejewild/bypass-whitelist-vpn": {
@@ -94,8 +94,8 @@
       "sub.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-26T12:14:47.9572429+00:00",
-    "AnalysisCount": 69,
+    "LastAnalyzed": "2026-12-26T21:16:52.0120302+00:00",
+    "AnalysisCount": 70,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-24T22:25:00.3652276+00:00",
-    "AnalysisCount": 46,
+    "LastAnalyzed": "2026-12-26T21:16:52.6266291+00:00",
+    "AnalysisCount": 47,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -385,9 +385,9 @@
       "8EB",
       "9PB"
     ],
-    "TotalNodes": 327,
-    "LastAnalyzed": "2026-12-25T04:05:38.885459+00:00",
-    "AnalysisCount": 16,
+    "TotalNodes": 318,
+    "LastAnalyzed": "2026-12-26T21:16:52.4147553+00:00",
+    "AnalysisCount": 17,
     "IsReliable": true
   },
   "rtwo2/FastNodes": {
@@ -431,9 +431,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 10,
-    "LastAnalyzed": "2026-12-26T12:14:46.6284623+00:00",
-    "AnalysisCount": 41,
+    "TotalNodes": 11,
+    "LastAnalyzed": "2026-12-26T21:16:51.8512033+00:00",
+    "AnalysisCount": 42,
     "IsReliable": true
   },
   "bubu629/free-aiptv-global-channels-solana-vpn--nodes-tv-tv6868-v2ray-vless-shadow": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 35,
-    "LastAnalyzed": "2026-12-26T12:14:47.8787123+00:00",
-    "AnalysisCount": 50,
+    "TotalNodes": 38,
+    "LastAnalyzed": "2026-12-26T21:16:52.9143479+00:00",
+    "AnalysisCount": 51,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -593,9 +593,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1990,
-    "LastAnalyzed": "2026-12-26T04:02:46.5891918+00:00",
-    "AnalysisCount": 57,
+    "TotalNodes": 1994,
+    "LastAnalyzed": "2026-12-26T12:14:47.8683528+00:00",
+    "AnalysisCount": 58,
     "IsReliable": true
   },
   "KillerKingSolo/RealityHop": {
@@ -654,8 +654,8 @@
       "configs/trojan.txt"
     ],
     "TotalNodes": 3000,
-    "LastAnalyzed": "2026-12-16T16:34:27.4130081+00:00",
-    "AnalysisCount": 3,
+    "LastAnalyzed": "2026-12-26T21:16:52.8079004+00:00",
+    "AnalysisCount": 4,
     "IsReliable": true
   },
   "mid8568/My-V2Ray-Nodes": {

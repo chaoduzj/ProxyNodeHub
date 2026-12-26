@@ -1,69 +1,70 @@
 {
-  "generated_at": "2026-12-26T12:14:56Z",
+  "generated_at": "2026-12-26T21:17:07Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3324,
-  "working": 818,
-  "failed": 2506,
+  "total": 5099,
+  "working": 1221,
+  "failed": 3878,
   "by_type": {
+    "vless": 43,
     "vmess": 416,
-    "trojan": 8,
-    "ss": 342,
-    "hy2": 19,
-    "vless": 29,
-    "tuic": 4
+    "trojan": 55,
+    "ss": 699,
+    "tuic": 1,
+    "hy2": 5,
+    "ssr": 2
   },
   "fastest": [
     {
-      "name": "shadowsocks-2179486659",
-      "delay_ms": 208,
+      "name": "hamedp71::🇺🇸-4",
+      "delay_ms": 152,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178648882",
-      "delay_ms": 214,
+      "name": "hamedp71::🇺🇸-5",
+      "delay_ms": 188,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252715",
-      "delay_ms": 219,
+      "name": "ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ💀",
+      "delay_ms": 190,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2179487673",
-      "delay_ms": 221,
+      "name": "🏳️ ShatakVPN 929032",
+      "delay_ms": 203,
       "type": "ss"
     },
     {
-      "name": "🇨🇦-2",
-      "delay_ms": 255,
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-62",
+      "delay_ms": 203,
+      "type": "ss"
+    },
+    {
+      "name": "T.me/Vpn_Mafia 🇺🇸",
+      "delay_ms": 204,
+      "type": "ss"
+    },
+    {
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-56",
+      "delay_ms": 204,
+      "type": "ss"
+    },
+    {
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-57",
+      "delay_ms": 204,
+      "type": "ss"
+    },
+    {
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-66",
+      "delay_ms": 205,
+      "type": "ss"
+    },
+    {
+      "name": "node-534",
+      "delay_ms": 209,
       "type": "vmess"
-    },
-    {
-      "name": "⚡-15",
-      "delay_ms": 293,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸US-23.175.145.21-0580",
-      "delay_ms": 294,
-      "type": "ss"
-    },
-    {
-      "name": "@FXxNET⚡️-5",
-      "delay_ms": 328,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2178649328",
-      "delay_ms": 372,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2174909781",
-      "delay_ms": 373,
-      "type": "ss"
     }
   ]
 }
