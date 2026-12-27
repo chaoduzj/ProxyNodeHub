@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8848,
-    "LastAnalyzed": "2026-12-27T12:28:39.7601355+00:00",
-    "AnalysisCount": 103,
+    "TotalNodes": 8900,
+    "LastAnalyzed": "2026-12-27T21:46:10.1417806+00:00",
+    "AnalysisCount": 104,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -63,8 +63,8 @@
       "sub"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-27T12:28:39.7708574+00:00",
-    "AnalysisCount": 92,
+    "LastAnalyzed": "2026-12-27T21:46:10.8896087+00:00",
+    "AnalysisCount": 93,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-26T21:16:52.6266291+00:00",
-    "AnalysisCount": 47,
+    "LastAnalyzed": "2026-12-27T21:46:10.749799+00:00",
+    "AnalysisCount": 48,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -431,9 +431,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 10,
-    "LastAnalyzed": "2026-12-27T12:28:39.2429404+00:00",
-    "AnalysisCount": 44,
+    "TotalNodes": 12,
+    "LastAnalyzed": "2026-12-27T21:46:09.9238781+00:00",
+    "AnalysisCount": 45,
     "IsReliable": true
   },
   "bubu629/free-aiptv-global-channels-solana-vpn--nodes-tv-tv6868-v2ray-vless-shadow": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 36,
-    "LastAnalyzed": "2026-12-27T12:28:39.4481354+00:00",
-    "AnalysisCount": 53,
+    "TotalNodes": 40,
+    "LastAnalyzed": "2026-12-27T21:46:10.0882945+00:00",
+    "AnalysisCount": 54,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -551,8 +551,8 @@
       "sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-27T12:28:39.2016257+00:00",
-    "AnalysisCount": 61,
+    "LastAnalyzed": "2026-12-27T21:46:09.8765238+00:00",
+    "AnalysisCount": 62,
     "IsReliable": false
   },
   "zs350235495-ui/tuijian": {
@@ -594,8 +594,8 @@
       "output/clash.yaml"
     ],
     "TotalNodes": 1996,
-    "LastAnalyzed": "2026-12-27T12:28:39.3851959+00:00",
-    "AnalysisCount": 60,
+    "LastAnalyzed": "2026-12-27T21:46:10.4376433+00:00",
+    "AnalysisCount": 61,
     "IsReliable": true
   },
   "KillerKingSolo/RealityHop": {
@@ -654,8 +654,8 @@
       "configs/trojan.txt"
     ],
     "TotalNodes": 3000,
-    "LastAnalyzed": "2026-12-26T21:16:52.8079004+00:00",
-    "AnalysisCount": 4,
+    "LastAnalyzed": "2026-12-27T21:46:10.9825761+00:00",
+    "AnalysisCount": 5,
     "IsReliable": true
   },
   "mid8568/My-V2Ray-Nodes": {
@@ -668,8 +668,8 @@
       "alive_nodes.txt"
     ],
     "TotalNodes": 14831,
-    "LastAnalyzed": "2026-12-20T20:58:35.7616317+00:00",
-    "AnalysisCount": 4,
+    "LastAnalyzed": "2026-12-27T21:46:11.0242379+00:00",
+    "AnalysisCount": 5,
     "IsReliable": true
   },
   "twj0/subseek": {
@@ -745,9 +745,9 @@
       "subscriptions/base64.txt",
       "subscriptions/clash.yaml"
     ],
-    "TotalNodes": 513,
-    "LastAnalyzed": "2026-12-25T22:22:14.610412+00:00",
-    "AnalysisCount": 4,
+    "TotalNodes": 548,
+    "LastAnalyzed": "2026-12-27T21:46:12.0174818+00:00",
+    "AnalysisCount": 5,
     "IsReliable": true
   },
   "Abol-Ghasem/v2ray-sub": {

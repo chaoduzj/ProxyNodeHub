@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-27T12:28:48Z",
+  "generated_at": "2026-12-27T21:46:21Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3418,
-  "working": 768,
-  "failed": 2650,
+  "total": 8917,
+  "working": 1986,
+  "failed": 6931,
   "by_type": {
-    "vless": 35,
-    "vmess": 361,
-    "ss": 345,
-    "hy2": 17,
-    "trojan": 7,
-    "tuic": 2,
+    "ss": 1185,
+    "vless": 106,
+    "vmess": 652,
+    "trojan": 24,
+    "hy2": 15,
+    "tuic": 3,
     "ssr": 1
   },
   "fastest": [
     {
-      "name": "shadowsocks-2178648990",
-      "delay_ms": 90,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2179486735",
-      "delay_ms": 95,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2175334237",
-      "delay_ms": 116,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2217880057",
-      "delay_ms": 122,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2217879076",
-      "delay_ms": 123,
-      "type": "ss"
-    },
-    {
-      "name": "node-249",
-      "delay_ms": 127,
+      "name": "13424@proxy_online_net",
+      "delay_ms": 408,
       "type": "vmess"
     },
     {
-      "name": "shadowsocks-1827963904",
-      "delay_ms": 129,
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-82",
+      "delay_ms": 422,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2208015665",
-      "delay_ms": 158,
+      "name": "hamedp71::🏴‍☠️-9",
+      "delay_ms": 423,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2212138540",
-      "delay_ms": 160,
+      "name": "🔰 @prrofile_purple (تلگرام)-2",
+      "delay_ms": 442,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2216958317",
-      "delay_ms": 160,
+      "name": "node-11896",
+      "delay_ms": 474,
+      "type": "vmess"
+    },
+    {
+      "name": "UN - UN176 - udptoos.com",
+      "delay_ms": 488,
+      "type": "ss"
+    },
+    {
+      "name": "UN - UN186 - udptoos.com",
+      "delay_ms": 489,
+      "type": "ss"
+    },
+    {
+      "name": "UN - UN184 - udptoos.com",
+      "delay_ms": 490,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2059002724",
+      "delay_ms": 490,
+      "type": "ss"
+    },
+    {
+      "name": "UN - UN175 - udptoos.com",
+      "delay_ms": 491,
       "type": "ss"
     }
   ]
