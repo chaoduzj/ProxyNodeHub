@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-27T21:46:21Z",
+  "generated_at": "2026-12-28T04:10:14Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 8917,
-  "working": 1986,
-  "failed": 6931,
+  "total": 4901,
+  "working": 1596,
+  "failed": 3305,
   "by_type": {
-    "ss": 1185,
-    "vless": 106,
-    "vmess": 652,
-    "trojan": 24,
-    "hy2": 15,
-    "tuic": 3,
-    "ssr": 1
+    "vmess": 1119,
+    "trojan": 14,
+    "vless": 51,
+    "hy2": 18,
+    "ss": 390,
+    "tuic": 2,
+    "ssr": 2
   },
   "fastest": [
     {
-      "name": "13424@proxy_online_net",
-      "delay_ms": 408,
-      "type": "vmess"
-    },
-    {
-      "name": "🔥Join+Telegram:@Farah_VPN🟣-82",
-      "delay_ms": 422,
+      "name": "shadowsocks-2179486779",
+      "delay_ms": 66,
       "type": "ss"
     },
     {
-      "name": "hamedp71::🏴‍☠️-9",
-      "delay_ms": 423,
+      "name": "shadowsocks-2174909796",
+      "delay_ms": 77,
       "type": "ss"
     },
     {
-      "name": "🔰 @prrofile_purple (تلگرام)-2",
-      "delay_ms": 442,
+      "name": "@proxy_online_net-7",
+      "delay_ms": 80,
       "type": "ss"
     },
     {
-      "name": "node-11896",
-      "delay_ms": 474,
-      "type": "vmess"
-    },
-    {
-      "name": "UN - UN176 - udptoos.com",
-      "delay_ms": 488,
+      "name": "shadowsocks-2179486803",
+      "delay_ms": 111,
       "type": "ss"
     },
     {
-      "name": "UN - UN186 - udptoos.com",
-      "delay_ms": 489,
+      "name": "🇺🇸US-142.214.215.218-0225",
+      "delay_ms": 116,
       "type": "ss"
     },
     {
-      "name": "UN - UN184 - udptoos.com",
-      "delay_ms": 490,
+      "name": "shadowsocks-2178649052",
+      "delay_ms": 118,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2059002724",
-      "delay_ms": 490,
+      "name": "shadowsocks-2205943008",
+      "delay_ms": 118,
       "type": "ss"
     },
     {
-      "name": "UN - UN175 - udptoos.com",
-      "delay_ms": 491,
+      "name": "@i10VPN⁶",
+      "delay_ms": 123,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2234316904",
+      "delay_ms": 146,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2186688362",
+      "delay_ms": 148,
       "type": "ss"
     }
   ]
