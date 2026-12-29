@@ -1,67 +1,69 @@
 {
-  "generated_at": "2026-12-29T01:25:06Z",
+  "generated_at": "2026-12-29T14:22:19Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 8393,
-  "working": 2497,
-  "failed": 5896,
+  "total": 3946,
+  "working": 1205,
+  "failed": 2741,
   "by_type": {
-    "vmess": 1270,
-    "ss": 1171,
-    "vless": 41,
-    "trojan": 9,
-    "hy2": 6
+    "ss": 290,
+    "vmess": 855,
+    "vless": 28,
+    "trojan": 11,
+    "hy2": 19,
+    "tuic": 1,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "US-57",
-      "delay_ms": 227,
+      "name": "node-2323",
+      "delay_ms": 139,
+      "type": "vmess"
+    },
+    {
+      "name": "US-VMESS-263ms-389",
+      "delay_ms": 153,
+      "type": "vmess"
+    },
+    {
+      "name": "🇺🇸-32",
+      "delay_ms": 198,
+      "type": "vmess"
+    },
+    {
+      "name": "🇺🇸-26",
+      "delay_ms": 203,
+      "type": "vmess"
+    },
+    {
+      "name": "🇺🇸-30",
+      "delay_ms": 203,
+      "type": "vmess"
+    },
+    {
+      "name": "01 | XX | 320.0Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 219,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-🚀@VPNine1-5",
-      "delay_ms": 234,
+      "name": "184 | XX | 0.2Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 224,
       "type": "ss"
     },
     {
-      "name": "US-50",
-      "delay_ms": 240,
+      "name": "🇺🇸US-15.204.106.165-0270",
+      "delay_ms": 225,
       "type": "ss"
     },
     {
-      "name": "US-94",
-      "delay_ms": 259,
+      "name": "🇺🇸-40",
+      "delay_ms": 228,
       "type": "ss"
     },
     {
-      "name": "US-139",
-      "delay_ms": 262,
-      "type": "ss"
-    },
-    {
-      "name": "US-146",
-      "delay_ms": 268,
-      "type": "ss"
-    },
-    {
-      "name": "US-69",
-      "delay_ms": 268,
-      "type": "ss"
-    },
-    {
-      "name": "US-126",
-      "delay_ms": 271,
-      "type": "ss"
-    },
-    {
-      "name": "US-300",
-      "delay_ms": 309,
-      "type": "ss"
-    },
-    {
-      "name": "US-59",
-      "delay_ms": 311,
+      "name": "@VPsave-17",
+      "delay_ms": 237,
       "type": "ss"
     }
   ]
