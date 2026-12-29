@@ -1,70 +1,11 @@
 {
-  "generated_at": "2026-12-29T14:22:19Z",
+  "generated_at": "2026-12-29T22:58:44Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3946,
-  "working": 1205,
-  "failed": 2741,
-  "by_type": {
-    "ss": 290,
-    "vmess": 855,
-    "vless": 28,
-    "trojan": 11,
-    "hy2": 19,
-    "tuic": 1,
-    "ssr": 1
-  },
-  "fastest": [
-    {
-      "name": "node-2323",
-      "delay_ms": 139,
-      "type": "vmess"
-    },
-    {
-      "name": "US-VMESS-263ms-389",
-      "delay_ms": 153,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸-32",
-      "delay_ms": 198,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸-26",
-      "delay_ms": 203,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸-30",
-      "delay_ms": 203,
-      "type": "vmess"
-    },
-    {
-      "name": "01 | XX | 320.0Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 219,
-      "type": "ss"
-    },
-    {
-      "name": "184 | XX | 0.2Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 224,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸US-15.204.106.165-0270",
-      "delay_ms": 225,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸-40",
-      "delay_ms": 228,
-      "type": "ss"
-    },
-    {
-      "name": "@VPsave-17",
-      "delay_ms": 237,
-      "type": "ss"
-    }
-  ]
+  "total": 20,
+  "working": 0,
+  "failed": 20,
+  "by_type": {},
+  "fastest": []
 }
