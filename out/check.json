@@ -1,69 +1,68 @@
 {
-  "generated_at": "2026-12-28T15:18:36Z",
+  "generated_at": "2026-12-29T01:25:06Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4474,
-  "working": 452,
-  "failed": 4022,
+  "total": 8393,
+  "working": 2497,
+  "failed": 5896,
   "by_type": {
-    "vmess": 148,
-    "ss": 236,
-    "vless": 46,
-    "hy2": 14,
-    "trojan": 5,
-    "tuic": 3
+    "vmess": 1270,
+    "ss": 1171,
+    "vless": 41,
+    "trojan": 9,
+    "hy2": 6
   },
   "fastest": [
     {
-      "name": "⚡16",
-      "delay_ms": 191,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸-32",
-      "delay_ms": 197,
-      "type": "vmess"
-    },
-    {
-      "name": "@ConfigV2RayNG-20",
-      "delay_ms": 200,
+      "name": "US-57",
+      "delay_ms": 227,
       "type": "ss"
     },
     {
       "name": "🇺🇸US-🚀@VPNine1-5",
-      "delay_ms": 208,
+      "delay_ms": 234,
       "type": "ss"
     },
     {
-      "name": "@EXPRESSVPN_420",
-      "delay_ms": 211,
+      "name": "US-50",
+      "delay_ms": 240,
       "type": "ss"
     },
     {
-      "name": "@VPsave-12",
-      "delay_ms": 227,
-      "type": "vmess"
+      "name": "US-94",
+      "delay_ms": 259,
+      "type": "ss"
     },
     {
-      "name": "🇺🇸-33",
-      "delay_ms": 257,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸-35",
+      "name": "US-139",
       "delay_ms": 262,
       "type": "ss"
     },
     {
-      "name": "🇨🇦-7",
-      "delay_ms": 263,
-      "type": "vmess"
+      "name": "US-146",
+      "delay_ms": 268,
+      "type": "ss"
     },
     {
-      "name": "@V2rayNPVTConfig-14",
-      "delay_ms": 265,
-      "type": "vmess"
+      "name": "US-69",
+      "delay_ms": 268,
+      "type": "ss"
+    },
+    {
+      "name": "US-126",
+      "delay_ms": 271,
+      "type": "ss"
+    },
+    {
+      "name": "US-300",
+      "delay_ms": 309,
+      "type": "ss"
+    },
+    {
+      "name": "US-59",
+      "delay_ms": 311,
+      "type": "ss"
     }
   ]
 }
