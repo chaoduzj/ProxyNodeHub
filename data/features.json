@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8728,
-    "LastAnalyzed": "2026-12-29T14:22:10.4924422+00:00",
-    "AnalysisCount": 108,
+    "TotalNodes": 8812,
+    "LastAnalyzed": "2026-12-30T04:28:46.6910129+00:00",
+    "AnalysisCount": 109,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 8,
-    "LastAnalyzed": "2026-12-29T14:22:11.3069712+00:00",
-    "AnalysisCount": 97,
+    "TotalNodes": 11,
+    "LastAnalyzed": "2026-12-30T04:28:47.3423992+00:00",
+    "AnalysisCount": 98,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-28T15:18:28.5742784+00:00",
-    "AnalysisCount": 49,
+    "LastAnalyzed": "2026-12-30T04:28:47.7870845+00:00",
+    "AnalysisCount": 50,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -431,9 +431,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 2,
-    "LastAnalyzed": "2026-12-29T22:58:40.3043455+00:00",
-    "AnalysisCount": 50,
+    "TotalNodes": 10,
+    "LastAnalyzed": "2026-12-30T04:28:47.1078562+00:00",
+    "AnalysisCount": 51,
     "IsReliable": true
   },
   "bubu629/free-aiptv-global-channels-solana-vpn--nodes-tv-tv6868-v2ray-vless-shadow": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 1206,
-    "LastAnalyzed": "2026-12-29T14:22:10.4867222+00:00",
-    "AnalysisCount": 58,
+    "TotalNodes": 40,
+    "LastAnalyzed": "2026-12-30T04:28:46.6331475+00:00",
+    "AnalysisCount": 59,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -551,8 +551,8 @@
       "sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T22:58:40.3043396+00:00",
-    "AnalysisCount": 67,
+    "LastAnalyzed": "2026-12-30T04:28:46.595833+00:00",
+    "AnalysisCount": 68,
     "IsReliable": false
   },
   "zs350235495-ui/tuijian": {
@@ -757,8 +757,8 @@
       "top100_sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-28T04:10:04.3810073+00:00",
-    "AnalysisCount": 6,
+    "LastAnalyzed": "2026-12-30T04:28:47.4027097+00:00",
+    "AnalysisCount": 7,
     "IsReliable": false
   },
   "Elmoshy/aenet-subs": {
@@ -809,9 +809,9 @@
     "KnownSubPaths": [
       "MyNodes.txt"
     ],
-    "TotalNodes": 115,
-    "LastAnalyzed": "2026-12-28T04:10:05.2052638+00:00",
-    "AnalysisCount": 1,
+    "TotalNodes": 141,
+    "LastAnalyzed": "2026-12-30T04:28:47.1967851+00:00",
+    "AnalysisCount": 2,
     "IsReliable": true
   },
   "wenxig/free-nodes-sub": {
@@ -859,7 +859,16 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T14:22:11.371891+00:00",
+    "LastAnalyzed": "2026-12-30T04:28:46.6150966+00:00",
+    "AnalysisCount": 2,
+    "IsReliable": false
+  },
+  "KazuhaHub/Passwall-Sub-Panel": {
+    "FullName": "KazuhaHub/Passwall-Sub-Panel",
+    "Category": 0,
+    "KnownSubPaths": [],
+    "TotalNodes": 0,
+    "LastAnalyzed": "2026-12-30T04:28:47.5009002+00:00",
     "AnalysisCount": 1,
     "IsReliable": false
   }

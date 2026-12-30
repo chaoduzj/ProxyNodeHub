@@ -1,11 +1,70 @@
 {
-  "generated_at": "2026-12-29T22:58:44Z",
+  "generated_at": "2026-12-30T04:28:56Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 20,
-  "working": 0,
-  "failed": 20,
-  "by_type": {},
-  "fastest": []
+  "total": 4108,
+  "working": 321,
+  "failed": 3787,
+  "by_type": {
+    "vless": 49,
+    "vmess": 122,
+    "trojan": 12,
+    "ss": 129,
+    "hy2": 7,
+    "tuic": 1,
+    "ssr": 1
+  },
+  "fastest": [
+    {
+      "name": "@monix_shop8-7",
+      "delay_ms": 226,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸251873",
+      "delay_ms": 248,
+      "type": "ss"
+    },
+    {
+      "name": "@ConfigV2RayNG-18",
+      "delay_ms": 251,
+      "type": "ss"
+    },
+    {
+      "name": "@meliproxyy-36",
+      "delay_ms": 265,
+      "type": "ss"
+    },
+    {
+      "name": "@V2rayNPVTConfig-26",
+      "delay_ms": 268,
+      "type": "ss"
+    },
+    {
+      "name": "@vpnsal-6",
+      "delay_ms": 268,
+      "type": "ss"
+    },
+    {
+      "name": "filembad-119",
+      "delay_ms": 270,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸US-23.175.145.172-0598",
+      "delay_ms": 271,
+      "type": "ss"
+    },
+    {
+      "name": "@VConfing-4",
+      "delay_ms": 275,
+      "type": "ss"
+    },
+    {
+      "name": "@monix_shop8-8",
+      "delay_ms": 282,
+      "type": "ss"
+    }
+  ]
 }
