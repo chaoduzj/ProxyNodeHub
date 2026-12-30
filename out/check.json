@@ -1,67 +1,63 @@
 {
-  "generated_at": "2026-12-30T13:30:50Z",
+  "generated_at": "2026-12-30T23:10:42Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 2387,
-  "working": 198,
-  "failed": 2189,
+  "total": 25,
+  "working": 11,
+  "failed": 14,
   "by_type": {
-    "vmess": 84,
-    "ss": 89,
-    "vless": 16,
-    "trojan": 6,
-    "hy2": 3
+    "ss": 11
   },
   "fastest": [
     {
-      "name": "@V2rayNPVTConfig-7",
-      "delay_ms": 125,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸-28",
-      "delay_ms": 127,
+      "name": "DE SS-06 | free-nodes",
+      "delay_ms": 273,
       "type": "ss"
     },
     {
-      "name": "US-5",
-      "delay_ms": 131,
+      "name": "DE SS-09 | free-nodes",
+      "delay_ms": 273,
       "type": "ss"
     },
     {
-      "name": "US-6",
-      "delay_ms": 134,
+      "name": "DE SS-10 | free-nodes",
+      "delay_ms": 273,
       "type": "ss"
     },
     {
-      "name": "@ConfigV2RayNG-11",
-      "delay_ms": 136,
+      "name": "DE SS-11 | free-nodes",
+      "delay_ms": 273,
       "type": "ss"
     },
     {
-      "name": "@VPsave-20",
-      "delay_ms": 149,
+      "name": "美国+华盛顿Cogent通信公司",
+      "delay_ms": 273,
       "type": "ss"
     },
     {
-      "name": "node-646",
-      "delay_ms": 151,
-      "type": "vmess"
-    },
-    {
-      "name": "US-3",
-      "delay_ms": 153,
+      "name": "DE SS-13 | free-nodes",
+      "delay_ms": 274,
       "type": "ss"
     },
     {
-      "name": "@filembad-20",
-      "delay_ms": 158,
+      "name": "DE SS-07 | free-nodes",
+      "delay_ms": 275,
       "type": "ss"
     },
     {
-      "name": "@proxy_online_net-8",
-      "delay_ms": 160,
+      "name": "DE SS-15 | free-nodes",
+      "delay_ms": 279,
+      "type": "ss"
+    },
+    {
+      "name": "DE SS-08 | free-nodes",
+      "delay_ms": 280,
+      "type": "ss"
+    },
+    {
+      "name": "DE SS-12 | free-nodes",
+      "delay_ms": 280,
       "type": "ss"
     }
   ]
