@@ -1,67 +1,68 @@
 {
-  "generated_at": "2026-12-31T04:38:26Z",
+  "generated_at": "2026-12-31T13:45:45Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 930,
-  "working": 740,
-  "failed": 190,
+  "total": 4395,
+  "working": 2549,
+  "failed": 1846,
   "by_type": {
-    "ss": 370,
-    "vmess": 359,
-    "vless": 6,
-    "trojan": 5
+    "vmess": 735,
+    "ss": 1794,
+    "vless": 12,
+    "trojan": 5,
+    "tuic": 3
   },
   "fastest": [
     {
-      "name": "shadowsocks-2212138542",
-      "delay_ms": 35,
+      "name": "🇺🇸US_68|3.1MB/s|M003-260806 [0164a564dc97]",
+      "delay_ms": 174,
       "type": "ss"
     },
     {
-      "name": "node-237",
-      "delay_ms": 38,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-2219168275",
-      "delay_ms": 39,
+      "name": "🇺🇸US_1684|1.9MB/s|A004-260618 [233683fb8e7d]",
+      "delay_ms": 197,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178648830",
-      "delay_ms": 42,
+      "name": "🇺🇸US_2324|2.5MB/s|A004-260618 [093ae2159d69]",
+      "delay_ms": 206,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252706",
-      "delay_ms": 45,
+      "name": "US-23",
+      "delay_ms": 238,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2177314660",
-      "delay_ms": 45,
+      "name": "🇺🇸US_794|911KB/s|A004-260618 [e4ca6b98baad]",
+      "delay_ms": 239,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2234315970",
-      "delay_ms": 47,
+      "name": "🇺🇸US_63|2.8MB/s|B007-260618 [a0ce4bfcf4c2]",
+      "delay_ms": 240,
       "type": "ss"
     },
     {
-      "name": "node-368",
-      "delay_ms": 58,
-      "type": "vmess"
+      "name": "US-26",
+      "delay_ms": 248,
+      "type": "ss"
     },
     {
-      "name": "node-392",
-      "delay_ms": 61,
-      "type": "vmess"
+      "name": "🇺🇸US_2510|2.8MB/s|M003-260806 [55ecd9592795]",
+      "delay_ms": 249,
+      "type": "ss"
     },
     {
-      "name": "node-369",
-      "delay_ms": 66,
-      "type": "vmess"
+      "name": "US-25",
+      "delay_ms": 255,
+      "type": "ss"
+    },
+    {
+      "name": "US-28",
+      "delay_ms": 259,
+      "type": "ss"
     }
   ]
 }
