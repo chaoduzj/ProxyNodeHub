@@ -1,111 +1,6 @@
 {
-  "generated_at": "2026-12-31T13:45:38.7870237+00:00",
+  "generated_at": "2026-12-31T23:00:51.5178072+00:00",
   "repositories": [
-    {
-      "full_name": "badhope/nodepulse",
-      "score": 91,
-      "total_nodes": 270,
-      "links": [
-        {
-          "name": "site/v2ray.txt",
-          "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/v2ray.txt",
-          "type": "Base64",
-          "node_count": 240
-        },
-        {
-          "name": "site/clash.yaml",
-          "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash.yaml",
-          "type": "Clash",
-          "node_count": 270
-        },
-        {
-          "name": "site/clash-lite.yaml",
-          "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash-lite.yaml",
-          "type": "Clash",
-          "node_count": 30
-        },
-        {
-          "name": "site/clash-pure.yaml",
-          "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash-pure.yaml",
-          "type": "Clash",
-          "node_count": 129
-        },
-        {
-          "name": "site/clash-stable.yaml",
-          "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash-stable.yaml",
-          "type": "Clash",
-          "node_count": 164
-        }
-      ]
-    },
-    {
-      "full_name": "Leechuihui/FreeHarbor",
-      "score": 86,
-      "total_nodes": 36,
-      "links": [
-        {
-          "name": "sub/all.txt",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt",
-          "type": "Base64",
-          "node_count": 36
-        },
-        {
-          "name": "sub/best.txt",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt",
-          "type": "Base64",
-          "node_count": 36
-        },
-        {
-          "name": "sub/vless.txt",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt",
-          "type": "Base64",
-          "node_count": 17
-        },
-        {
-          "name": "sub/vmess.txt",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt",
-          "type": "Base64",
-          "node_count": 17
-        }
-      ]
-    },
-    {
-      "full_name": "Barabama/FreeNodes",
-      "score": 82,
-      "total_nodes": 5127,
-      "links": [
-        {
-          "name": "nodes/cfmem.txt",
-          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.txt",
-          "type": "Base64",
-          "node_count": 5
-        },
-        {
-          "name": "nodes/fxrj.yaml",
-          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml",
-          "type": "Base64",
-          "node_count": 1589
-        },
-        {
-          "name": "nodes/yudou.txt",
-          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou.txt",
-          "type": "Base64",
-          "node_count": 243
-        },
-        {
-          "name": "nodes/cfmem.yaml",
-          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml",
-          "type": "Base64",
-          "node_count": 60
-        },
-        {
-          "name": "nodes/merged.txt",
-          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt",
-          "type": "Base64",
-          "node_count": 5127
-        }
-      ]
-    },
     {
       "full_name": "bushilian/bushilian",
       "score": 80,
@@ -118,94 +13,17 @@
           "node_count": 1
         }
       ]
-    },
-    {
-      "full_name": "v2raydog-node/free-nodes",
-      "score": 80,
-      "total_nodes": 5,
-      "links": [
-        {
-          "name": "nodes.txt",
-          "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/nodes.txt",
-          "type": "Base64",
-          "node_count": 5
-        },
-        {
-          "name": "v2ray.txt",
-          "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/v2ray.txt",
-          "type": "Base64",
-          "node_count": 5
-        },
-        {
-          "name": "clash.yaml",
-          "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml",
-          "type": "Clash",
-          "node_count": 5
-        },
-        {
-          "name": "shadowrocket.txt",
-          "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/shadowrocket.txt",
-          "type": "Base64",
-          "node_count": 5
-        }
-      ]
-    },
-    {
-      "full_name": "Andrejewild/bypass-whitelist-vpn",
-      "score": 73,
-      "total_nodes": 20,
-      "links": [
-        {
-          "name": "sub.txt",
-          "url": "https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt",
-          "type": "Base64",
-          "node_count": 20
-        }
-      ]
-    },
-    {
-      "full_name": "Pawdroid/Free-servers",
-      "score": 28,
-      "total_nodes": 5,
-      "links": [
-        {
-          "name": "sub",
-          "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-          "type": "Base64",
-          "node_count": 5
-        }
-      ]
     }
   ],
   "subscriptions": [
-    "https://raw.githubusercontent.com/badhope/nodepulse/main/site/v2ray.txt",
-    "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash.yaml",
-    "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash-lite.yaml",
-    "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash-pure.yaml",
-    "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash-stable.yaml",
-    "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt",
-    "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt",
-    "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt",
-    "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt",
-    "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.txt",
-    "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml",
-    "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou.txt",
-    "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml",
-    "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt",
-    "https://raw.githubusercontent.com/bushilian/bushilian/main/sub",
-    "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/nodes.txt",
-    "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/v2ray.txt",
-    "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml",
-    "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/shadowrocket.txt",
-    "https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub"
+    "https://raw.githubusercontent.com/bushilian/bushilian/main/sub"
   ],
   "failed_searches": 0,
   "failed_repositories": 0,
   "failed_downloads": 0,
-  "yaml_skipped": 7,
-  "total_nodes": 5762,
-  "unique_nodes": 4405,
-  "clash_nodes": 4395,
-  "clash_skipped": 10
+  "yaml_skipped": 0,
+  "total_nodes": 1,
+  "unique_nodes": 1,
+  "clash_nodes": 1,
+  "clash_skipped": 0
 }
