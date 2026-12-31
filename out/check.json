@@ -1,64 +1,67 @@
 {
-  "generated_at": "2026-12-30T23:10:42Z",
+  "generated_at": "2026-12-31T04:38:26Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 25,
-  "working": 11,
-  "failed": 14,
+  "total": 930,
+  "working": 740,
+  "failed": 190,
   "by_type": {
-    "ss": 11
+    "ss": 370,
+    "vmess": 359,
+    "vless": 6,
+    "trojan": 5
   },
   "fastest": [
     {
-      "name": "DE SS-06 | free-nodes",
-      "delay_ms": 273,
+      "name": "shadowsocks-2212138542",
+      "delay_ms": 35,
       "type": "ss"
     },
     {
-      "name": "DE SS-09 | free-nodes",
-      "delay_ms": 273,
+      "name": "node-237",
+      "delay_ms": 38,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-2219168275",
+      "delay_ms": 39,
       "type": "ss"
     },
     {
-      "name": "DE SS-10 | free-nodes",
-      "delay_ms": 273,
+      "name": "shadowsocks-2178648830",
+      "delay_ms": 42,
       "type": "ss"
     },
     {
-      "name": "DE SS-11 | free-nodes",
-      "delay_ms": 273,
+      "name": "shadowsocks-2175252706",
+      "delay_ms": 45,
       "type": "ss"
     },
     {
-      "name": "美国+华盛顿Cogent通信公司",
-      "delay_ms": 273,
+      "name": "shadowsocks-2177314660",
+      "delay_ms": 45,
       "type": "ss"
     },
     {
-      "name": "DE SS-13 | free-nodes",
-      "delay_ms": 274,
+      "name": "shadowsocks-2234315970",
+      "delay_ms": 47,
       "type": "ss"
     },
     {
-      "name": "DE SS-07 | free-nodes",
-      "delay_ms": 275,
-      "type": "ss"
+      "name": "node-368",
+      "delay_ms": 58,
+      "type": "vmess"
     },
     {
-      "name": "DE SS-15 | free-nodes",
-      "delay_ms": 279,
-      "type": "ss"
+      "name": "node-392",
+      "delay_ms": 61,
+      "type": "vmess"
     },
     {
-      "name": "DE SS-08 | free-nodes",
-      "delay_ms": 280,
-      "type": "ss"
-    },
-    {
-      "name": "DE SS-12 | free-nodes",
-      "delay_ms": 280,
-      "type": "ss"
+      "name": "node-369",
+      "delay_ms": 66,
+      "type": "vmess"
     }
   ]
 }

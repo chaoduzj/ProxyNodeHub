@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 7,
-    "LastAnalyzed": "2026-12-30T23:10:33.0808746+00:00",
-    "AnalysisCount": 100,
+    "TotalNodes": 8,
+    "LastAnalyzed": "2026-12-31T04:38:16.6858721+00:00",
+    "AnalysisCount": 101,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -94,8 +94,8 @@
       "sub.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-30T13:30:35.7054494+00:00",
-    "AnalysisCount": 77,
+    "LastAnalyzed": "2026-12-31T04:38:16.4582329+00:00",
+    "AnalysisCount": 78,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-30T13:30:35.5226814+00:00",
-    "AnalysisCount": 51,
+    "LastAnalyzed": "2026-12-31T04:38:17.5324058+00:00",
+    "AnalysisCount": 52,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -431,9 +431,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 6,
-    "LastAnalyzed": "2026-12-30T13:30:34.7186133+00:00",
-    "AnalysisCount": 52,
+    "TotalNodes": 5,
+    "LastAnalyzed": "2026-12-31T04:38:16.3335189+00:00",
+    "AnalysisCount": 53,
     "IsReliable": true
   },
   "bubu629/free-aiptv-global-channels-solana-vpn--nodes-tv-tv6868-v2ray-vless-shadow": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 31,
-    "LastAnalyzed": "2026-12-30T13:30:34.9064168+00:00",
-    "AnalysisCount": 60,
+    "TotalNodes": 40,
+    "LastAnalyzed": "2026-12-31T04:38:16.728607+00:00",
+    "AnalysisCount": 61,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -551,8 +551,8 @@
       "sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-30T23:10:33.031245+00:00",
-    "AnalysisCount": 70,
+    "LastAnalyzed": "2026-12-31T04:38:16.2303397+00:00",
+    "AnalysisCount": 71,
     "IsReliable": false
   },
   "zs350235495-ui/tuijian": {
@@ -693,9 +693,9 @@
     "KnownSubPaths": [
       "v2ray-base64.txt"
     ],
-    "TotalNodes": 1077,
-    "LastAnalyzed": "2026-12-22T22:41:00.3105923+00:00",
-    "AnalysisCount": 2,
+    "TotalNodes": 979,
+    "LastAnalyzed": "2026-12-31T04:38:17.6201028+00:00",
+    "AnalysisCount": 3,
     "IsReliable": true
   },
   "jichangx/free-nodes": {
@@ -757,8 +757,8 @@
       "top100_sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-30T04:28:47.4027097+00:00",
-    "AnalysisCount": 7,
+    "LastAnalyzed": "2026-12-31T04:38:16.7644783+00:00",
+    "AnalysisCount": 8,
     "IsReliable": false
   },
   "Elmoshy/aenet-subs": {
@@ -822,8 +822,8 @@
       "data/sub.yaml"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-30T23:10:33.1916627+00:00",
-    "AnalysisCount": 4,
+    "LastAnalyzed": "2026-12-31T04:38:16.9925698+00:00",
+    "AnalysisCount": 5,
     "IsReliable": true
   },
   "lumia-1270/proxy-subscription": {
@@ -849,9 +849,9 @@
       "site/clash-pure.yaml",
       "site/clash-stable.yaml"
     ],
-    "TotalNodes": 194,
-    "LastAnalyzed": "2026-12-29T14:22:11.0694057+00:00",
-    "AnalysisCount": 1,
+    "TotalNodes": 263,
+    "LastAnalyzed": "2026-12-31T04:38:17.6478316+00:00",
+    "AnalysisCount": 2,
     "IsReliable": true
   },
   "2061005728lyw-rgb/clash-node-curator": {
