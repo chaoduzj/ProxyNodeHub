@@ -1,67 +1,24 @@
 {
-  "generated_at": "2027-01-01T14:19:16Z",
+  "generated_at": "2027-01-01T23:06:08Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 5931,
-  "working": 3203,
-  "failed": 2728,
+  "total": 7,
+  "working": 2,
+  "failed": 5,
   "by_type": {
-    "vmess": 1094,
-    "ss": 2052,
-    "hy2": 9,
-    "vless": 20,
-    "trojan": 28
+    "vmess": 1,
+    "ss": 1
   },
   "fastest": [
     {
-      "name": "🇺🇸US_973|1.1MB/s|A004-260618 [244f632b1f2c]",
-      "delay_ms": 159,
-      "type": "ss"
+      "name": "node-1",
+      "delay_ms": 221,
+      "type": "vmess"
     },
     {
-      "name": "177 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 168,
-      "type": "ss"
-    },
-    {
-      "name": "178 | CA | 0.4Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 168,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸US_629|1.2MB/s|A004-260618 [86d460d46e1b]",
-      "delay_ms": 168,
-      "type": "ss"
-    },
-    {
-      "name": "168 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 169,
-      "type": "ss"
-    },
-    {
-      "name": "169 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 169,
-      "type": "ss"
-    },
-    {
-      "name": "170 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 169,
-      "type": "ss"
-    },
-    {
-      "name": "171 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 169,
-      "type": "ss"
-    },
-    {
-      "name": "172 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 169,
-      "type": "ss"
-    },
-    {
-      "name": "173 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 169,
+      "name": "美国 bushilian 每天更新优质节点 https://github.com/bushilian",
+      "delay_ms": 3956,
       "type": "ss"
     }
   ]

@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 5,
-    "LastAnalyzed": "2027-01-01T14:19:06.2523385+00:00",
-    "AnalysisCount": 103,
+    "TotalNodes": 9,
+    "LastAnalyzed": "2027-01-01T23:05:59.5609699+00:00",
+    "AnalysisCount": 104,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -176,8 +176,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-31T23:00:49.759641+00:00",
-    "AnalysisCount": 53,
+    "LastAnalyzed": "2027-01-01T23:05:59.8219654+00:00",
+    "AnalysisCount": 54,
     "IsReliable": false
   },
   "nodesradar/nodesradar-my": {
@@ -185,8 +185,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-31T23:00:49.721087+00:00",
-    "AnalysisCount": 52,
+    "LastAnalyzed": "2027-01-01T23:05:59.9466274+00:00",
+    "AnalysisCount": 53,
     "IsReliable": false
   },
   "nodesradar/nodesradar-id": {
@@ -194,8 +194,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-31T23:00:50.0484024+00:00",
-    "AnalysisCount": 46,
+    "LastAnalyzed": "2027-01-01T23:06:00.2010756+00:00",
+    "AnalysisCount": 47,
     "IsReliable": false
   },
   "nodesradar/nodesradar-vi": {
@@ -203,8 +203,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-31T23:00:50.4716837+00:00",
-    "AnalysisCount": 39,
+    "LastAnalyzed": "2027-01-01T23:06:00.7332938+00:00",
+    "AnalysisCount": 40,
     "IsReliable": false
   },
   "nodesradar/nodesradar-ar": {
@@ -212,8 +212,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-31T23:00:50.5763013+00:00",
-    "AnalysisCount": 31,
+    "LastAnalyzed": "2027-01-01T23:06:00.9691571+00:00",
+    "AnalysisCount": 32,
     "IsReliable": false
   },
   "nodesradar/nodesradar-ur": {
@@ -221,8 +221,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-31T23:00:50.4582645+00:00",
-    "AnalysisCount": 35,
+    "LastAnalyzed": "2027-01-01T23:06:00.7870369+00:00",
+    "AnalysisCount": 36,
     "IsReliable": false
   },
   "zhangdunlong/free-v2ray-nodes": {
@@ -293,8 +293,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-31T23:00:50.6766571+00:00",
-    "AnalysisCount": 21,
+    "LastAnalyzed": "2027-01-01T23:06:01.1195691+00:00",
+    "AnalysisCount": 22,
     "IsReliable": false
   },
   "nodesradar/nodesradar-fa": {
@@ -431,9 +431,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 5,
-    "LastAnalyzed": "2027-01-01T14:19:06.3321262+00:00",
-    "AnalysisCount": 56,
+    "TotalNodes": 2,
+    "LastAnalyzed": "2027-01-01T23:05:59.7979792+00:00",
+    "AnalysisCount": 57,
     "IsReliable": true
   },
   "bubu629/free-aiptv-global-channels-solana-vpn--nodes-tv-tv6868-v2ray-vless-shadow": {
@@ -551,8 +551,8 @@
       "sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2027-01-01T14:19:06.2523425+00:00",
-    "AnalysisCount": 74,
+    "LastAnalyzed": "2027-01-01T23:05:59.8473046+00:00",
+    "AnalysisCount": 75,
     "IsReliable": false
   },
   "zs350235495-ui/tuijian": {
