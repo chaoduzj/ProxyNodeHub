@@ -1,11 +1,68 @@
 {
-  "generated_at": "2026-12-31T23:00:54Z",
+  "generated_at": "2027-01-01T14:19:16Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 1,
-  "working": 0,
-  "failed": 1,
-  "by_type": {},
-  "fastest": []
+  "total": 5931,
+  "working": 3203,
+  "failed": 2728,
+  "by_type": {
+    "vmess": 1094,
+    "ss": 2052,
+    "hy2": 9,
+    "vless": 20,
+    "trojan": 28
+  },
+  "fastest": [
+    {
+      "name": "🇺🇸US_973|1.1MB/s|A004-260618 [244f632b1f2c]",
+      "delay_ms": 159,
+      "type": "ss"
+    },
+    {
+      "name": "177 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 168,
+      "type": "ss"
+    },
+    {
+      "name": "178 | CA | 0.4Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 168,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸US_629|1.2MB/s|A004-260618 [86d460d46e1b]",
+      "delay_ms": 168,
+      "type": "ss"
+    },
+    {
+      "name": "168 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 169,
+      "type": "ss"
+    },
+    {
+      "name": "169 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 169,
+      "type": "ss"
+    },
+    {
+      "name": "170 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 169,
+      "type": "ss"
+    },
+    {
+      "name": "171 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 169,
+      "type": "ss"
+    },
+    {
+      "name": "172 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 169,
+      "type": "ss"
+    },
+    {
+      "name": "173 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 169,
+      "type": "ss"
+    }
+  ]
 }
