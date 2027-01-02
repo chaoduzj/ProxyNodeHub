@@ -1,66 +1,67 @@
 {
-  "generated_at": "2027-01-02T04:23:37Z",
+  "generated_at": "2027-01-02T12:53:41Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 316,
-  "working": 148,
-  "failed": 168,
+  "total": 3271,
+  "working": 2373,
+  "failed": 898,
   "by_type": {
-    "vmess": 70,
-    "ss": 62,
-    "trojan": 8,
-    "vless": 8
+    "vmess": 1370,
+    "ss": 951,
+    "vless": 39,
+    "trojan": 10,
+    "hy2": 3
   },
   "fastest": [
     {
-      "name": "US-19",
-      "delay_ms": 13,
-      "type": "ss"
-    },
-    {
-      "name": "US-04",
-      "delay_ms": 16,
-      "type": "ss"
-    },
-    {
-      "name": "US-14",
-      "delay_ms": 20,
-      "type": "ss"
-    },
-    {
-      "name": "US-17",
-      "delay_ms": 20,
-      "type": "ss"
-    },
-    {
-      "name": "node-45",
-      "delay_ms": 20,
+      "name": "node-1621",
+      "delay_ms": 67,
       "type": "vmess"
     },
     {
-      "name": "US-07",
-      "delay_ms": 21,
-      "type": "ss"
-    },
-    {
-      "name": "node-2",
-      "delay_ms": 33,
+      "name": "node-1050",
+      "delay_ms": 78,
       "type": "vmess"
     },
     {
-      "name": "node-5",
-      "delay_ms": 33,
+      "name": "node-868",
+      "delay_ms": 85,
       "type": "vmess"
     },
     {
-      "name": "北美地区+V2CROSS.COM",
-      "delay_ms": 33,
-      "type": "ss"
+      "name": "node-731",
+      "delay_ms": 89,
+      "type": "vmess"
     },
     {
-      "name": "node-8",
-      "delay_ms": 37,
+      "name": "ZZ-vmess-421ms",
+      "delay_ms": 93,
+      "type": "vmess"
+    },
+    {
+      "name": "node-635",
+      "delay_ms": 97,
+      "type": "vmess"
+    },
+    {
+      "name": "ZZ-vmess-423ms",
+      "delay_ms": 99,
+      "type": "vmess"
+    },
+    {
+      "name": "node-898",
+      "delay_ms": 104,
+      "type": "vmess"
+    },
+    {
+      "name": "node-1600",
+      "delay_ms": 121,
+      "type": "vmess"
+    },
+    {
+      "name": "node-790",
+      "delay_ms": 136,
       "type": "vmess"
     }
   ]
