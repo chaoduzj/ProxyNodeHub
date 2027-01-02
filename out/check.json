@@ -1,25 +1,67 @@
 {
-  "generated_at": "2027-01-01T23:06:08Z",
+  "generated_at": "2027-01-02T04:23:37Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 7,
-  "working": 2,
-  "failed": 5,
+  "total": 316,
+  "working": 148,
+  "failed": 168,
   "by_type": {
-    "vmess": 1,
-    "ss": 1
+    "vmess": 70,
+    "ss": 62,
+    "trojan": 8,
+    "vless": 8
   },
   "fastest": [
     {
-      "name": "node-1",
-      "delay_ms": 221,
+      "name": "US-19",
+      "delay_ms": 13,
+      "type": "ss"
+    },
+    {
+      "name": "US-04",
+      "delay_ms": 16,
+      "type": "ss"
+    },
+    {
+      "name": "US-14",
+      "delay_ms": 20,
+      "type": "ss"
+    },
+    {
+      "name": "US-17",
+      "delay_ms": 20,
+      "type": "ss"
+    },
+    {
+      "name": "node-45",
+      "delay_ms": 20,
       "type": "vmess"
     },
     {
-      "name": "美国 bushilian 每天更新优质节点 https://github.com/bushilian",
-      "delay_ms": 3956,
+      "name": "US-07",
+      "delay_ms": 21,
       "type": "ss"
+    },
+    {
+      "name": "node-2",
+      "delay_ms": 33,
+      "type": "vmess"
+    },
+    {
+      "name": "node-5",
+      "delay_ms": 33,
+      "type": "vmess"
+    },
+    {
+      "name": "北美地区+V2CROSS.COM",
+      "delay_ms": 33,
+      "type": "ss"
+    },
+    {
+      "name": "node-8",
+      "delay_ms": 37,
+      "type": "vmess"
     }
   ]
 }
